@@ -6,3 +6,6 @@ venv/
 
 # Nested git repo (external dataset clone) - has its own .git, clone separately per its README
 Vietnamese-Sentiment-Analysis/
+
+# Downloaded ViHSD cache (regenerate via scripts/import_vihsd_sample.py)
+data/real/.vihsd_cache/
