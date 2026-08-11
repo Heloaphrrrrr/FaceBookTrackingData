@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Nested git repo (external dataset clone) - has its own .git, clone separately per its README
+Vietnamese-Sentiment-Analysis/

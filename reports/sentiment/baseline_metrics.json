@@ -1,0 +1,214 @@
+{
+  "version": "baseline_20260711_131421",
+  "dataset_path": "C:\\Users\\ACER\\OneDrive\\Desktop\\Facebook scrapping\\data\\labeled\\sentiment_reviews.csv",
+  "artifact_path": "C:\\Users\\ACER\\OneDrive\\Desktop\\Facebook scrapping\\models_artifacts\\sentiment\\sentiment_baseline.joblib",
+  "versioned_artifact_path": "C:\\Users\\ACER\\OneDrive\\Desktop\\Facebook scrapping\\models_artifacts\\sentiment\\sentiment_baseline_20260711_131421.joblib",
+  "train_size": 5100,
+  "test_size": 1050,
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "results": [
+    {
+      "model_name": "tfidf_logistic_regression",
+      "accuracy": 0.699047619047619,
+      "macro_precision": 0.703253493239519,
+      "macro_recall": 0.699047619047619,
+      "macro_f1": 0.7000862663906142,
+      "weighted_f1": 0.7000862663906142,
+      "negative_recall": 0.6914285714285714,
+      "classification_report": {
+        "positive": {
+          "precision": 0.7639751552795031,
+          "recall": 0.7028571428571428,
+          "f1-score": 0.7321428571428571,
+          "support": 350.0
+        },
+        "neutral": {
+          "precision": 0.634020618556701,
+          "recall": 0.7028571428571428,
+          "f1-score": 0.6666666666666666,
+          "support": 350.0
+        },
+        "negative": {
+          "precision": 0.711764705882353,
+          "recall": 0.6914285714285714,
+          "f1-score": 0.7014492753623188,
+          "support": 350.0
+        },
+        "accuracy": 0.699047619047619,
+        "macro avg": {
+          "precision": 0.703253493239519,
+          "recall": 0.699047619047619,
+          "f1-score": 0.7000862663906142,
+          "support": 1050.0
+        },
+        "weighted avg": {
+          "precision": 0.703253493239519,
+          "recall": 0.699047619047619,
+          "f1-score": 0.7000862663906142,
+          "support": 1050.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "positive",
+          "neutral",
+          "negative"
+        ],
+        "matrix": [
+          [
+            246,
+            67,
+            37
+          ],
+          [
+            43,
+            246,
+            61
+          ],
+          [
+            33,
+            75,
+            242
+          ]
+        ]
+      }
+    },
+    {
+      "model_name": "tfidf_linear_svm",
+      "accuracy": 0.6952380952380952,
+      "macro_precision": 0.6968769382337867,
+      "macro_recall": 0.6952380952380953,
+      "macro_f1": 0.6958294961946598,
+      "weighted_f1": 0.69582949619466,
+      "negative_recall": 0.7028571428571428,
+      "classification_report": {
+        "positive": {
+          "precision": 0.7396449704142012,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.7267441860465116,
+          "support": 350.0
+        },
+        "neutral": {
+          "precision": 0.6358695652173914,
+          "recall": 0.6685714285714286,
+          "f1-score": 0.6518105849582173,
+          "support": 350.0
+        },
+        "negative": {
+          "precision": 0.7151162790697675,
+          "recall": 0.7028571428571428,
+          "f1-score": 0.7089337175792507,
+          "support": 350.0
+        },
+        "accuracy": 0.6952380952380952,
+        "macro avg": {
+          "precision": 0.6968769382337867,
+          "recall": 0.6952380952380953,
+          "f1-score": 0.6958294961946598,
+          "support": 1050.0
+        },
+        "weighted avg": {
+          "precision": 0.6968769382337867,
+          "recall": 0.6952380952380952,
+          "f1-score": 0.69582949619466,
+          "support": 1050.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "positive",
+          "neutral",
+          "negative"
+        ],
+        "matrix": [
+          [
+            250,
+            65,
+            35
+          ],
+          [
+            53,
+            234,
+            63
+          ],
+          [
+            35,
+            69,
+            246
+          ]
+        ]
+      }
+    }
+  ],
+  "best_model": "tfidf_logistic_regression",
+  "best_metrics": {
+    "model_name": "tfidf_logistic_regression",
+    "accuracy": 0.699047619047619,
+    "macro_precision": 0.703253493239519,
+    "macro_recall": 0.699047619047619,
+    "macro_f1": 0.7000862663906142,
+    "weighted_f1": 0.7000862663906142,
+    "negative_recall": 0.6914285714285714,
+    "classification_report": {
+      "positive": {
+        "precision": 0.7639751552795031,
+        "recall": 0.7028571428571428,
+        "f1-score": 0.7321428571428571,
+        "support": 350.0
+      },
+      "neutral": {
+        "precision": 0.634020618556701,
+        "recall": 0.7028571428571428,
+        "f1-score": 0.6666666666666666,
+        "support": 350.0
+      },
+      "negative": {
+        "precision": 0.711764705882353,
+        "recall": 0.6914285714285714,
+        "f1-score": 0.7014492753623188,
+        "support": 350.0
+      },
+      "accuracy": 0.699047619047619,
+      "macro avg": {
+        "precision": 0.703253493239519,
+        "recall": 0.699047619047619,
+        "f1-score": 0.7000862663906142,
+        "support": 1050.0
+      },
+      "weighted avg": {
+        "precision": 0.703253493239519,
+        "recall": 0.699047619047619,
+        "f1-score": 0.7000862663906142,
+        "support": 1050.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "matrix": [
+        [
+          246,
+          67,
+          37
+        ],
+        [
+          43,
+          246,
+          61
+        ],
+        [
+          33,
+          75,
+          242
+        ]
+      ]
+    }
+  }
+}

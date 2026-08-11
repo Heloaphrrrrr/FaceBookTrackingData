@@ -1,0 +1,139 @@
+{
+  "version": "baseline_20260803_160510",
+  "model_name": "hybrid_isolation_forest_business_rule",
+  "post_count": 60,
+  "feature_names": [
+    "negative_ratio",
+    "neutral_ratio",
+    "angry_count",
+    "sad_count",
+    "share_count",
+    "comment_count",
+    "comment_growth_rate",
+    "engagement_score"
+  ],
+  "contamination": 0.2,
+  "isolation_forest": {
+    "precision": 0.9166666666666666,
+    "recall": 0.9166666666666666,
+    "f1": 0.9166666666666666,
+    "true_positives": 11,
+    "false_positives": 1,
+    "false_negatives": 1,
+    "true_negatives": 47
+  },
+  "rule_zscore": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "true_positives": 9,
+    "false_positives": 0,
+    "false_negatives": 3,
+    "true_negatives": 48
+  },
+  "business_crisis_rule": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "true_positives": 12,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 48
+  },
+  "selected_hybrid": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "true_positives": 12,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 48
+  },
+  "alert_count": 12,
+  "alerts": [
+    {
+      "post_id": "post_060",
+      "score": 1.0,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (37); sad_count cao bat thuong (29)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_020",
+      "score": 0.890422949110257,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (37); sad_count cao bat thuong (29)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_005",
+      "score": 0.8691275554878671,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (25); sad_count cao bat thuong (20)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_045",
+      "score": 0.7868388753164618,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (25); sad_count cao bat thuong (20)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_040",
+      "score": 0.7844448755028754,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (37); sad_count cao bat thuong (29)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_055",
+      "score": 0.7662896286340041,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (33); sad_count cao bat thuong (26)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_010",
+      "score": 0.7310342213561315,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (29); sad_count cao bat thuong (23)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_015",
+      "score": 0.7058245149455171,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (33); sad_count cao bat thuong (26)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_025",
+      "score": 0.6672614365964327,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (25); sad_count cao bat thuong (20)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_050",
+      "score": 0.6637464181948047,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (29); sad_count cao bat thuong (23)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_035",
+      "score": 0.580823735018225,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (33); sad_count cao bat thuong (26)",
+      "is_anomaly_seed": 1
+    },
+    {
+      "post_id": "post_030",
+      "score": 0.5493998618873693,
+      "risk_level": "high",
+      "reason": "angry_count cao bat thuong (29); sad_count cao bat thuong (23)",
+      "is_anomaly_seed": 1
+    }
+  ]
+}

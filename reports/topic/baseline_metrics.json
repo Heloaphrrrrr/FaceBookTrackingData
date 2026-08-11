@@ -1,0 +1,95 @@
+{
+  "version": "baseline_20260803_160510",
+  "model_name": "tfidf_nmf",
+  "topic_count": 5,
+  "document_count": 60,
+  "adjusted_rand_index_seed": 1.0,
+  "mean_topic_confidence": 0.9954035995760516,
+  "topics": [
+    {
+      "topic_id": 0,
+      "topic_name": "doi_tra",
+      "keywords": [
+        "bán",
+        "chính sách",
+        "cập nhật",
+        "chính",
+        "cập",
+        "trả",
+        "nếu sản",
+        "nếu",
+        "phẩm lỗi",
+        "đổi trả"
+      ],
+      "document_count": 12
+    },
+    {
+      "topic_id": 1,
+      "topic_name": "san_pham_moi",
+      "keywords": [
+        "chất liệu",
+        "dễ phối",
+        "hè",
+        "dễ",
+        "nhẹ và",
+        "mùa hè",
+        "mùa",
+        "mắt bộ",
+        "mắt",
+        "mới chất"
+      ],
+      "document_count": 12
+    },
+    {
+      "topic_id": 2,
+      "topic_name": "giao_hang_cham",
+      "keywords": [
+        "bị giao",
+        "xin",
+        "đơn bị",
+        "xin lỗi",
+        "chậm",
+        "vì",
+        "vì một",
+        "tải",
+        "hàng vì",
+        "tải vận"
+      ],
+      "document_count": 12
+    },
+    {
+      "topic_id": 3,
+      "topic_name": "khuyen_mai",
+      "keywords": [
+        "299k",
+        "30",
+        "299k comment",
+        "comment",
+        "comment mã",
+        "30 đơn",
+        "đơn từ",
+        "để",
+        "để tư",
+        "tư"
+      ],
+      "document_count": 12
+    },
+    {
+      "topic_id": 4,
+      "topic_name": "giao_hang",
+      "keywords": [
+        "24h",
+        "vực",
+        "giao hàng",
+        "có thể",
+        "vực nội",
+        "khu",
+        "báo",
+        "báo lịch",
+        "tuần này",
+        "này khu"
+      ],
+      "document_count": 12
+    }
+  ]
+}

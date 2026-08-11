@@ -1,0 +1,8 @@
+joblib>=1.5
+numpy>=2.0
+pandas>=2.2
+plotly>=6.0
+scikit-learn>=1.8
+streamlit>=1.45
+colorama>=0.4.6; platform_system == "Windows"
+APScheduler>=3.11

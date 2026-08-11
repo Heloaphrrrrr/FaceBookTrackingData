@@ -1,0 +1,56 @@
+{
+  "version": "baseline_20260711_131424",
+  "page_id": "page_001",
+  "draft_key": "8c7a56682311",
+  "strategy": "engagement_model_blend",
+  "confidence_level": "high",
+  "reason": "Model engagement la tin hieu chinh, ket hop 20% trung binh lich su de pha cac diem dong hang.",
+  "candidate_count": 126,
+  "top_slots": [
+    {
+      "slot_time": "2026-08-26T21:00:00",
+      "day_of_week": 2,
+      "day_name": "Thu 4",
+      "hour_of_day": 21,
+      "predicted_engagement": 478.2262209410627,
+      "model_prediction": 485.581942842995,
+      "historical_score": 448.80333333333334
+    },
+    {
+      "slot_time": "2026-08-21T21:00:00",
+      "day_of_week": 4,
+      "day_name": "Thu 6",
+      "hour_of_day": 21,
+      "predicted_engagement": 477.975804274396,
+      "model_prediction": 485.581942842995,
+      "historical_score": 447.55125
+    },
+    {
+      "slot_time": "2026-08-20T21:00:00",
+      "day_of_week": 3,
+      "day_name": "Thu 5",
+      "hour_of_day": 21,
+      "predicted_engagement": 477.63830427439603,
+      "model_prediction": 485.581942842995,
+      "historical_score": 445.86375
+    },
+    {
+      "slot_time": "2026-08-25T21:00:00",
+      "day_of_week": 1,
+      "day_name": "Thu 3",
+      "hour_of_day": 21,
+      "predicted_engagement": 477.56288760772935,
+      "model_prediction": 485.581942842995,
+      "historical_score": 445.4866666666666
+    },
+    {
+      "slot_time": "2026-08-26T09:00:00",
+      "day_of_week": 2,
+      "day_name": "Thu 4",
+      "hour_of_day": 9,
+      "predicted_engagement": 476.77268484364777,
+      "model_prediction": 489.8243977212264,
+      "historical_score": 424.5658333333333
+    }
+  ]
+}

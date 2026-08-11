@@ -1,0 +1,289 @@
+{
+  "project": "Facebook Fanpage NLP - Mini Social Listening Dashboard",
+  "dataset": {
+    "pages": 3,
+    "posts": 60,
+    "comments": 900,
+    "post_analytics": 60,
+    "anomaly_alerts": 12,
+    "engagement_predictions": 60,
+    "posting_recommendations": 15,
+    "pipeline_runs": 44,
+    "model_versions": 17
+  },
+  "sentiment_distribution": {
+    "negative": 108,
+    "neutral": 360,
+    "positive": 432
+  },
+  "metrics": {
+    "sentiment": {
+      "model_name": "tfidf_logistic_regression",
+      "accuracy": 0.699047619047619,
+      "macro_precision": 0.703253493239519,
+      "macro_recall": 0.699047619047619,
+      "macro_f1": 0.7000862663906142,
+      "weighted_f1": 0.7000862663906142,
+      "negative_recall": 0.6914285714285714,
+      "classification_report": {
+        "positive": {
+          "precision": 0.7639751552795031,
+          "recall": 0.7028571428571428,
+          "f1-score": 0.7321428571428571,
+          "support": 350.0
+        },
+        "neutral": {
+          "precision": 0.634020618556701,
+          "recall": 0.7028571428571428,
+          "f1-score": 0.6666666666666666,
+          "support": 350.0
+        },
+        "negative": {
+          "precision": 0.711764705882353,
+          "recall": 0.6914285714285714,
+          "f1-score": 0.7014492753623188,
+          "support": 350.0
+        },
+        "accuracy": 0.699047619047619,
+        "macro avg": {
+          "precision": 0.703253493239519,
+          "recall": 0.699047619047619,
+          "f1-score": 0.7000862663906142,
+          "support": 1050.0
+        },
+        "weighted avg": {
+          "precision": 0.703253493239519,
+          "recall": 0.699047619047619,
+          "f1-score": 0.7000862663906142,
+          "support": 1050.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "positive",
+          "neutral",
+          "negative"
+        ],
+        "matrix": [
+          [
+            246,
+            67,
+            37
+          ],
+          [
+            43,
+            246,
+            61
+          ],
+          [
+            33,
+            75,
+            242
+          ]
+        ]
+      }
+    },
+    "topic": {
+      "adjusted_rand_index_seed": 1.0,
+      "mean_topic_confidence": 0.9954035995760516,
+      "topic_count": 5
+    },
+    "anomaly_isolation_forest": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "true_positives": 11,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "true_negatives": 47
+    },
+    "anomaly_hybrid": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 12,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 48
+    },
+    "engagement": {
+      "model_name": "gradient_boosting",
+      "mae": 74.18292436867377,
+      "rmse": 82.58952949694391,
+      "r2": 0.36824274993386374,
+      "spearman": 0.9352028352316923,
+      "actual": [
+        525.0,
+        712.0,
+        501.0,
+        519.5,
+        546.0,
+        572.5,
+        779.0,
+        534.5,
+        561.0,
+        587.5,
+        614.0,
+        832.0
+      ],
+      "predicted": [
+        489.9613689407447,
+        659.2133666832362,
+        455.01022965363745,
+        483.533279288186,
+        492.616864934603,
+        492.21027236999697,
+        670.9528294891418,
+        483.80567982255957,
+        489.41136345923053,
+        492.616864934603,
+        519.0363811214762,
+        665.4364068784993
+      ]
+    }
+  },
+  "recommendation": {
+    "version": "baseline_20260803_160514",
+    "page_id": "page_001",
+    "draft_key": "8c7a56682311",
+    "strategy": "engagement_model_blend",
+    "confidence_level": "high",
+    "reason": "Model engagement la tin hieu chinh, ket hop 20% trung binh lich su de pha cac diem dong hang.",
+    "candidate_count": 126,
+    "top_slots": [
+      {
+        "slot_time": "2026-08-26T21:00:00",
+        "day_of_week": 2,
+        "day_name": "Thu 4",
+        "hour_of_day": 21,
+        "predicted_engagement": 478.2262209410627,
+        "model_prediction": 485.581942842995,
+        "historical_score": 448.80333333333334
+      },
+      {
+        "slot_time": "2026-08-21T21:00:00",
+        "day_of_week": 4,
+        "day_name": "Thu 6",
+        "hour_of_day": 21,
+        "predicted_engagement": 477.975804274396,
+        "model_prediction": 485.581942842995,
+        "historical_score": 447.55125
+      },
+      {
+        "slot_time": "2026-08-20T21:00:00",
+        "day_of_week": 3,
+        "day_name": "Thu 5",
+        "hour_of_day": 21,
+        "predicted_engagement": 477.63830427439603,
+        "model_prediction": 485.581942842995,
+        "historical_score": 445.86375
+      },
+      {
+        "slot_time": "2026-08-25T21:00:00",
+        "day_of_week": 1,
+        "day_name": "Thu 3",
+        "hour_of_day": 21,
+        "predicted_engagement": 477.56288760772935,
+        "model_prediction": 485.581942842995,
+        "historical_score": 445.4866666666666
+      },
+      {
+        "slot_time": "2026-08-26T09:00:00",
+        "day_of_week": 2,
+        "day_name": "Thu 4",
+        "hour_of_day": 9,
+        "predicted_engagement": 476.77268484364777,
+        "model_prediction": 489.8243977212264,
+        "historical_score": 424.5658333333333
+      }
+    ]
+  },
+  "latest_pipeline_runs": [
+    {
+      "pipeline_name": "posting_time_recommendation",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:14",
+      "finished_at": "2026-08-03T16:05:14",
+      "posts_processed": 1,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "posting_time_recommendation",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:14",
+      "finished_at": "2026-08-03T16:05:14",
+      "posts_processed": 1,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "posting_time_recommendation",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:14",
+      "finished_at": "2026-08-03T16:05:14",
+      "posts_processed": 1,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "train_engagement_baseline",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:14",
+      "finished_at": "2026-08-03T16:05:14",
+      "posts_processed": 60,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "train_anomaly_baseline",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:10",
+      "finished_at": "2026-08-03T16:05:10",
+      "posts_processed": 60,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "train_topic_baseline",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:10",
+      "finished_at": "2026-08-03T16:05:10",
+      "posts_processed": 60,
+      "comments_processed": 0
+    },
+    {
+      "pipeline_name": "predict_comment_sentiment",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:10",
+      "finished_at": "2026-08-03T16:05:10",
+      "posts_processed": 0,
+      "comments_processed": 900
+    },
+    {
+      "pipeline_name": "preprocess_comments",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:10",
+      "finished_at": "2026-08-03T16:05:10",
+      "posts_processed": 0,
+      "comments_processed": 900
+    },
+    {
+      "pipeline_name": "csv_sample_import",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:09",
+      "finished_at": "2026-08-03T16:05:10",
+      "posts_processed": 60,
+      "comments_processed": 900
+    },
+    {
+      "pipeline_name": "daily_pipeline",
+      "status": "success",
+      "started_at": "2026-08-03T16:05:09",
+      "finished_at": "2026-08-03T16:05:14",
+      "posts_processed": 60,
+      "comments_processed": 900
+    }
+  ],
+  "known_limitations": [
+    "Mock fanpage data and seed labels can make evaluation easier than real Facebook data.",
+    "Engagement topic feature is predicted from the post message alone (pre-publication); it no longer uses the post-plus-comment topic assignment.",
+    "Historical average features use a causal expanding window over strictly earlier posts; evaluation uses a fixed chronological 80/20 holdout (see feature_temporality/evaluation_protocol in reports/engagement/baseline_metrics.json).",
+    "engagement_predictions stores the holdout-only evaluation model's predictions labeled by split (train/test); the production model (fit on 100% of history) is used only for the saved artifact and post_analytics.predicted_engagement, not for headline metrics."
+  ]
+}

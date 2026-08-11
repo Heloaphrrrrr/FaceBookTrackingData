@@ -1,0 +1,13 @@
+post_id,score,risk_level,reason,is_anomaly_seed
+post_060,1.0,high,angry_count cao bat thuong (37); sad_count cao bat thuong (29),1
+post_020,0.890422949110257,high,angry_count cao bat thuong (37); sad_count cao bat thuong (29),1
+post_005,0.8691275554878671,high,angry_count cao bat thuong (25); sad_count cao bat thuong (20),1
+post_045,0.7868388753164618,high,angry_count cao bat thuong (25); sad_count cao bat thuong (20),1
+post_040,0.7844448755028754,high,angry_count cao bat thuong (37); sad_count cao bat thuong (29),1
+post_055,0.7662896286340041,high,angry_count cao bat thuong (33); sad_count cao bat thuong (26),1
+post_010,0.7310342213561315,high,angry_count cao bat thuong (29); sad_count cao bat thuong (23),1
+post_015,0.7058245149455171,high,angry_count cao bat thuong (33); sad_count cao bat thuong (26),1
+post_025,0.6672614365964327,high,angry_count cao bat thuong (25); sad_count cao bat thuong (20),1
+post_050,0.6637464181948047,high,angry_count cao bat thuong (29); sad_count cao bat thuong (23),1
+post_035,0.580823735018225,high,angry_count cao bat thuong (33); sad_count cao bat thuong (26),1
+post_030,0.5493998618873693,high,angry_count cao bat thuong (29); sad_count cao bat thuong (23),1

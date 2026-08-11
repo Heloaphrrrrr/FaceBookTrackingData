@@ -1,0 +1,234 @@
+{
+  "version": "baseline_20260803_160514",
+  "best_model": "gradient_boosting",
+  "train_size": 48,
+  "test_size": 12,
+  "split_strategy": "chronological_80_20",
+  "topic_feature_source": "post_message_pre_publication_topic_model",
+  "feature_temporality": "causal_expanding_window: each row's historical_avg_* features are computed only from posts strictly earlier by created_time, so no row's features see its own or any later post's engagement outcome.",
+  "evaluation_protocol": "Fixed chronological holdout. best_metrics/results above come from a model fit only on the first 80% of posts by time (x_train) and scored on the untouched last 20% (x_test). engagement_predictions stores that same holdout-only model's predictions for every post, labeled split='train' or split='test', so dashboard charts can show true out-of-sample accuracy instead of an optimistic in-sample fit.",
+  "production_model_note": "The saved artifact and post_analytics.predicted_engagement come from a separate production model refit on 100% of history for use in future draft recommendations; its in-sample fit is not used for the reported accuracy metrics.",
+  "model_features": [
+    "hour_of_day",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "text_length",
+    "has_link",
+    "has_image",
+    "has_video",
+    "historical_avg_engagement_by_hour",
+    "historical_avg_engagement_by_day",
+    "historical_avg_engagement_by_topic",
+    "page_avg_engagement",
+    "post_type",
+    "topic_name",
+    "sentiment_tone"
+  ],
+  "results": [
+    {
+      "model_name": "random_forest",
+      "mae": 90.92489298115079,
+      "rmse": 101.76948194924998,
+      "r2": 0.04074211407095707,
+      "spearman": 0.8391608391608393,
+      "actual": [
+        525.0,
+        712.0,
+        501.0,
+        519.5,
+        546.0,
+        572.5,
+        779.0,
+        534.5,
+        561.0,
+        587.5,
+        614.0,
+        832.0
+      ],
+      "predicted": [
+        479.9942038690477,
+        631.6621269841268,
+        454.90788244047616,
+        476.51035863095245,
+        480.1832906746032,
+        478.4874791666667,
+        631.8186686507935,
+        478.0123358134925,
+        483.2197187500001,
+        477.8295327380952,
+        487.76501785714277,
+        632.5106686507935
+      ]
+    },
+    {
+      "model_name": "gradient_boosting",
+      "mae": 74.18292436867377,
+      "rmse": 82.58952949694391,
+      "r2": 0.36824274993386374,
+      "spearman": 0.9352028352316923,
+      "actual": [
+        525.0,
+        712.0,
+        501.0,
+        519.5,
+        546.0,
+        572.5,
+        779.0,
+        534.5,
+        561.0,
+        587.5,
+        614.0,
+        832.0
+      ],
+      "predicted": [
+        489.9613689407447,
+        659.2133666832362,
+        455.01022965363745,
+        483.533279288186,
+        492.616864934603,
+        492.21027236999697,
+        670.9528294891418,
+        483.80567982255957,
+        489.41136345923053,
+        492.616864934603,
+        519.0363811214762,
+        665.4364068784993
+      ]
+    }
+  ],
+  "best_metrics": {
+    "model_name": "gradient_boosting",
+    "mae": 74.18292436867377,
+    "rmse": 82.58952949694391,
+    "r2": 0.36824274993386374,
+    "spearman": 0.9352028352316923,
+    "actual": [
+      525.0,
+      712.0,
+      501.0,
+      519.5,
+      546.0,
+      572.5,
+      779.0,
+      534.5,
+      561.0,
+      587.5,
+      614.0,
+      832.0
+    ],
+    "predicted": [
+      489.9613689407447,
+      659.2133666832362,
+      455.01022965363745,
+      483.533279288186,
+      492.616864934603,
+      492.21027236999697,
+      670.9528294891418,
+      483.80567982255957,
+      489.41136345923053,
+      492.616864934603,
+      519.0363811214762,
+      665.4364068784993
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "historical_avg_engagement_by_topic",
+      "importance": 0.8624474460058599
+    },
+    {
+      "feature": "page_avg_engagement",
+      "importance": 0.1060372679475187
+    },
+    {
+      "feature": "topic_name_giao_hang_cham",
+      "importance": 0.013339768144605288
+    },
+    {
+      "feature": "historical_avg_engagement_by_hour",
+      "importance": 0.0074144089862387755
+    },
+    {
+      "feature": "historical_avg_engagement_by_day",
+      "importance": 0.005080997899748829
+    },
+    {
+      "feature": "text_length",
+      "importance": 0.0036745572405190233
+    },
+    {
+      "feature": "hour_of_day",
+      "importance": 0.001110188595768158
+    },
+    {
+      "feature": "month",
+      "importance": 0.0007328056975423449
+    },
+    {
+      "feature": "sentiment_tone_negative",
+      "importance": 6.941703596015444e-05
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 3.230706126262072e-05
+    },
+    {
+      "feature": "topic_name_doi_tra",
+      "importance": 1.9238182224393562e-05
+    },
+    {
+      "feature": "has_image",
+      "importance": 1.598249598186826e-05
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 1.0026511491534657e-05
+    },
+    {
+      "feature": "post_type_link",
+      "importance": 9.74671027662814e-06
+    },
+    {
+      "feature": "sentiment_tone_neutral",
+      "importance": 3.3084656350783913e-06
+    },
+    {
+      "feature": "has_link",
+      "importance": 2.5330193667178976e-06
+    },
+    {
+      "feature": "has_video",
+      "importance": 0.0
+    },
+    {
+      "feature": "post_type_image",
+      "importance": 0.0
+    },
+    {
+      "feature": "post_type_text",
+      "importance": 0.0
+    },
+    {
+      "feature": "post_type_video",
+      "importance": 0.0
+    },
+    {
+      "feature": "topic_name_giao_hang",
+      "importance": 0.0
+    },
+    {
+      "feature": "topic_name_khuyen_mai",
+      "importance": 0.0
+    },
+    {
+      "feature": "topic_name_san_pham_moi",
+      "importance": 0.0
+    },
+    {
+      "feature": "sentiment_tone_positive",
+      "importance": 0.0
+    }
+  ],
+  "recommendation_model_eligible": true
+}

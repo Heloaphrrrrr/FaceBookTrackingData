@@ -1,0 +1,17 @@
+{
+  "database_path": "data/db/fanpage_nlp.sqlite3",
+  "sample_data_dir": "data/sample",
+  "sentiment_source_dir": "Vietnamese-Sentiment-Analysis",
+  "sentiment_dataset_path": "data/labeled/sentiment_reviews.csv",
+  "daily_time": "06:00",
+  "retrain_day_of_week": "sun",
+  "retrain_time": "02:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "recommendation": {
+    "message": "Gioi thieu san pham moi voi uu dai cho khach hang",
+    "post_type": "image",
+    "topic_name": "san_pham_moi",
+    "sentiment_tone": "positive",
+    "top_k": 5
+  }
+}

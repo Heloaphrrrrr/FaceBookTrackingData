@@ -1,0 +1,901 @@
+comment_id,post_id,message,created_time,like_count,parent_comment_id,is_reply,sentiment_seed,topic_seed,is_anomaly_seed
+cmt_0001,post_001,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-21T08:12:00,8,,0,positive,khuyen_mai,0
+cmt_0002,post_001,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-21T08:24:00,10,,0,positive,khuyen_mai,0
+cmt_0003,post_001,shop oi con size M ko?,2026-06-21T08:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0004,post_001,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-21T08:48:00,14,,0,positive,khuyen_mai,0
+cmt_0005,post_001,"Giao hang cham qua, minh ko nhan dc hang",2026-06-21T09:00:00,16,,0,negative,khuyen_mai,0
+cmt_0006,post_001,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-21T09:12:00,1,cmt_0005,1,positive,khuyen_mai,0
+cmt_0007,post_001,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-21T09:24:00,3,,0,positive,khuyen_mai,0
+cmt_0008,post_001,shop oi con size M ko?,2026-06-21T09:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0009,post_001,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-21T09:48:00,7,,0,positive,khuyen_mai,0
+cmt_0010,post_001,"Giao hang cham qua, minh ko nhan dc hang",2026-06-21T10:00:00,9,,0,negative,khuyen_mai,0
+cmt_0011,post_001,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-21T10:12:00,11,,0,positive,khuyen_mai,0
+cmt_0012,post_001,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-21T10:24:00,13,cmt_0011,1,positive,khuyen_mai,0
+cmt_0013,post_001,shop oi con size M ko?,2026-06-21T10:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0014,post_001,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-21T10:48:00,0,,0,positive,khuyen_mai,0
+cmt_0015,post_001,"Giao hang cham qua, minh ko nhan dc hang",2026-06-21T11:00:00,2,,0,negative,khuyen_mai,0
+cmt_0016,post_002,Có áp mã giảm giá cho đơn này không?,2026-06-22T11:12:00,7,,0,neutral,giao_hang,0
+cmt_0017,post_002,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-22T11:24:00,10,,0,positive,giao_hang,0
+cmt_0018,post_002,shop oi con size M ko?,2026-06-22T11:36:00,11,,0,neutral,giao_hang,0
+cmt_0019,post_002,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-22T11:48:00,14,,0,negative,giao_hang,0
+cmt_0020,post_002,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-22T12:00:00,15,,0,neutral,giao_hang,0
+cmt_0021,post_002,Có áp mã giảm giá cho đơn này không?,2026-06-22T12:12:00,0,cmt_0020,1,neutral,giao_hang,0
+cmt_0022,post_002,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-22T12:24:00,3,,0,positive,giao_hang,0
+cmt_0023,post_002,shop oi con size M ko?,2026-06-22T12:36:00,4,,0,neutral,giao_hang,0
+cmt_0024,post_002,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-22T12:48:00,7,,0,negative,giao_hang,0
+cmt_0025,post_002,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-22T13:00:00,8,,0,neutral,giao_hang,0
+cmt_0026,post_002,Có áp mã giảm giá cho đơn này không?,2026-06-22T13:12:00,10,,0,neutral,giao_hang,0
+cmt_0027,post_002,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-22T13:24:00,13,cmt_0026,1,positive,giao_hang,0
+cmt_0028,post_002,shop oi con size M ko?,2026-06-22T13:36:00,14,,0,neutral,giao_hang,0
+cmt_0029,post_002,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-22T13:48:00,0,,0,negative,giao_hang,0
+cmt_0030,post_002,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-22T14:00:00,1,,0,neutral,giao_hang,0
+cmt_0031,post_003,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-23T14:12:00,8,,0,positive,san_pham_moi,0
+cmt_0032,post_003,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-23T14:24:00,10,,0,positive,san_pham_moi,0
+cmt_0033,post_003,shop oi con size M ko?,2026-06-23T14:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0034,post_003,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-23T14:48:00,14,,0,positive,san_pham_moi,0
+cmt_0035,post_003,"Giao hang cham qua, minh ko nhan dc hang",2026-06-23T15:00:00,16,,0,negative,san_pham_moi,0
+cmt_0036,post_003,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-23T15:12:00,1,cmt_0035,1,positive,san_pham_moi,0
+cmt_0037,post_003,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-23T15:24:00,3,,0,positive,san_pham_moi,0
+cmt_0038,post_003,shop oi con size M ko?,2026-06-23T15:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0039,post_003,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-23T15:48:00,7,,0,positive,san_pham_moi,0
+cmt_0040,post_003,"Giao hang cham qua, minh ko nhan dc hang",2026-06-23T16:00:00,9,,0,negative,san_pham_moi,0
+cmt_0041,post_003,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-23T16:12:00,11,,0,positive,san_pham_moi,0
+cmt_0042,post_003,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-23T16:24:00,13,cmt_0041,1,positive,san_pham_moi,0
+cmt_0043,post_003,shop oi con size M ko?,2026-06-23T16:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0044,post_003,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-23T16:48:00,0,,0,positive,san_pham_moi,0
+cmt_0045,post_003,"Giao hang cham qua, minh ko nhan dc hang",2026-06-23T17:00:00,2,,0,negative,san_pham_moi,0
+cmt_0046,post_004,Có áp mã giảm giá cho đơn này không?,2026-06-24T17:12:00,7,,0,neutral,doi_tra,0
+cmt_0047,post_004,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-24T17:24:00,10,,0,positive,doi_tra,0
+cmt_0048,post_004,shop oi con size M ko?,2026-06-24T17:36:00,11,,0,neutral,doi_tra,0
+cmt_0049,post_004,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-24T17:48:00,14,,0,negative,doi_tra,0
+cmt_0050,post_004,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-24T18:00:00,15,,0,neutral,doi_tra,0
+cmt_0051,post_004,Có áp mã giảm giá cho đơn này không?,2026-06-24T18:12:00,0,cmt_0050,1,neutral,doi_tra,0
+cmt_0052,post_004,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-24T18:24:00,3,,0,positive,doi_tra,0
+cmt_0053,post_004,shop oi con size M ko?,2026-06-24T18:36:00,4,,0,neutral,doi_tra,0
+cmt_0054,post_004,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-24T18:48:00,7,,0,negative,doi_tra,0
+cmt_0055,post_004,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-24T19:00:00,8,,0,neutral,doi_tra,0
+cmt_0056,post_004,Có áp mã giảm giá cho đơn này không?,2026-06-24T19:12:00,10,,0,neutral,doi_tra,0
+cmt_0057,post_004,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-24T19:24:00,13,cmt_0056,1,positive,doi_tra,0
+cmt_0058,post_004,shop oi con size M ko?,2026-06-24T19:36:00,14,,0,neutral,doi_tra,0
+cmt_0059,post_004,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-24T19:48:00,0,,0,negative,doi_tra,0
+cmt_0060,post_004,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-24T20:00:00,1,,0,neutral,doi_tra,0
+cmt_0061,post_005,"Màu thực tế khác hình, hơi thất vọng",2026-06-25T20:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0062,post_005,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-25T20:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0063,post_005,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-25T20:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0064,post_005,Bao giờ có thêm màu đen vậy ạ?,2026-06-25T20:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0065,post_005,"sp ok, shop tu van nhanh, se ung ho tiep",2026-06-25T21:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0066,post_005,"Màu thực tế khác hình, hơi thất vọng",2026-06-25T21:12:00,1,cmt_0065,1,negative,giao_hang_cham,1
+cmt_0067,post_005,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-25T21:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0068,post_005,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-25T21:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0069,post_005,Bao giờ có thêm màu đen vậy ạ?,2026-06-25T21:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0070,post_005,"sp ok, shop tu van nhanh, se ung ho tiep",2026-06-25T22:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0071,post_005,"Màu thực tế khác hình, hơi thất vọng",2026-06-25T22:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0072,post_005,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-25T22:24:00,13,cmt_0071,1,negative,giao_hang_cham,1
+cmt_0073,post_005,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-25T22:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0074,post_005,Bao giờ có thêm màu đen vậy ạ?,2026-06-25T22:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0075,post_005,"sp ok, shop tu van nhanh, se ung ho tiep",2026-06-25T23:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0076,post_006,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-26T09:12:00,8,,0,positive,khuyen_mai,0
+cmt_0077,post_006,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-26T09:24:00,10,,0,positive,khuyen_mai,0
+cmt_0078,post_006,shop oi con size M ko?,2026-06-26T09:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0079,post_006,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-26T09:48:00,14,,0,positive,khuyen_mai,0
+cmt_0080,post_006,"Giao hang cham qua, minh ko nhan dc hang",2026-06-26T10:00:00,16,,0,negative,khuyen_mai,0
+cmt_0081,post_006,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-26T10:12:00,1,cmt_0080,1,positive,khuyen_mai,0
+cmt_0082,post_006,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-26T10:24:00,3,,0,positive,khuyen_mai,0
+cmt_0083,post_006,shop oi con size M ko?,2026-06-26T10:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0084,post_006,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-26T10:48:00,7,,0,positive,khuyen_mai,0
+cmt_0085,post_006,"Giao hang cham qua, minh ko nhan dc hang",2026-06-26T11:00:00,9,,0,negative,khuyen_mai,0
+cmt_0086,post_006,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-26T11:12:00,11,,0,positive,khuyen_mai,0
+cmt_0087,post_006,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-26T11:24:00,13,cmt_0086,1,positive,khuyen_mai,0
+cmt_0088,post_006,shop oi con size M ko?,2026-06-26T11:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0089,post_006,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-26T11:48:00,0,,0,positive,khuyen_mai,0
+cmt_0090,post_006,"Giao hang cham qua, minh ko nhan dc hang",2026-06-26T12:00:00,2,,0,negative,khuyen_mai,0
+cmt_0091,post_007,Có áp mã giảm giá cho đơn này không?,2026-06-27T12:12:00,7,,0,neutral,giao_hang,0
+cmt_0092,post_007,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-27T12:24:00,10,,0,positive,giao_hang,0
+cmt_0093,post_007,shop oi con size M ko?,2026-06-27T12:36:00,11,,0,neutral,giao_hang,0
+cmt_0094,post_007,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-27T12:48:00,14,,0,negative,giao_hang,0
+cmt_0095,post_007,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-27T13:00:00,15,,0,neutral,giao_hang,0
+cmt_0096,post_007,Có áp mã giảm giá cho đơn này không?,2026-06-27T13:12:00,0,cmt_0095,1,neutral,giao_hang,0
+cmt_0097,post_007,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-27T13:24:00,3,,0,positive,giao_hang,0
+cmt_0098,post_007,shop oi con size M ko?,2026-06-27T13:36:00,4,,0,neutral,giao_hang,0
+cmt_0099,post_007,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-27T13:48:00,7,,0,negative,giao_hang,0
+cmt_0100,post_007,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-27T14:00:00,8,,0,neutral,giao_hang,0
+cmt_0101,post_007,Có áp mã giảm giá cho đơn này không?,2026-06-27T14:12:00,10,,0,neutral,giao_hang,0
+cmt_0102,post_007,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-27T14:24:00,13,cmt_0101,1,positive,giao_hang,0
+cmt_0103,post_007,shop oi con size M ko?,2026-06-27T14:36:00,14,,0,neutral,giao_hang,0
+cmt_0104,post_007,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-27T14:48:00,0,,0,negative,giao_hang,0
+cmt_0105,post_007,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-27T15:00:00,1,,0,neutral,giao_hang,0
+cmt_0106,post_008,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-28T15:12:00,8,,0,positive,san_pham_moi,0
+cmt_0107,post_008,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-28T15:24:00,10,,0,positive,san_pham_moi,0
+cmt_0108,post_008,shop oi con size M ko?,2026-06-28T15:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0109,post_008,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-28T15:48:00,14,,0,positive,san_pham_moi,0
+cmt_0110,post_008,"Giao hang cham qua, minh ko nhan dc hang",2026-06-28T16:00:00,16,,0,negative,san_pham_moi,0
+cmt_0111,post_008,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-28T16:12:00,1,cmt_0110,1,positive,san_pham_moi,0
+cmt_0112,post_008,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-28T16:24:00,3,,0,positive,san_pham_moi,0
+cmt_0113,post_008,shop oi con size M ko?,2026-06-28T16:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0114,post_008,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-28T16:48:00,7,,0,positive,san_pham_moi,0
+cmt_0115,post_008,"Giao hang cham qua, minh ko nhan dc hang",2026-06-28T17:00:00,9,,0,negative,san_pham_moi,0
+cmt_0116,post_008,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-06-28T17:12:00,11,,0,positive,san_pham_moi,0
+cmt_0117,post_008,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-28T17:24:00,13,cmt_0116,1,positive,san_pham_moi,0
+cmt_0118,post_008,shop oi con size M ko?,2026-06-28T17:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0119,post_008,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-06-28T17:48:00,0,,0,positive,san_pham_moi,0
+cmt_0120,post_008,"Giao hang cham qua, minh ko nhan dc hang",2026-06-28T18:00:00,2,,0,negative,san_pham_moi,0
+cmt_0121,post_009,Có áp mã giảm giá cho đơn này không?,2026-06-29T18:12:00,7,,0,neutral,doi_tra,0
+cmt_0122,post_009,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-29T18:24:00,10,,0,positive,doi_tra,0
+cmt_0123,post_009,shop oi con size M ko?,2026-06-29T18:36:00,11,,0,neutral,doi_tra,0
+cmt_0124,post_009,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-29T18:48:00,14,,0,negative,doi_tra,0
+cmt_0125,post_009,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-29T19:00:00,15,,0,neutral,doi_tra,0
+cmt_0126,post_009,Có áp mã giảm giá cho đơn này không?,2026-06-29T19:12:00,0,cmt_0125,1,neutral,doi_tra,0
+cmt_0127,post_009,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-29T19:24:00,3,,0,positive,doi_tra,0
+cmt_0128,post_009,shop oi con size M ko?,2026-06-29T19:36:00,4,,0,neutral,doi_tra,0
+cmt_0129,post_009,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-29T19:48:00,7,,0,negative,doi_tra,0
+cmt_0130,post_009,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-29T20:00:00,8,,0,neutral,doi_tra,0
+cmt_0131,post_009,Có áp mã giảm giá cho đơn này không?,2026-06-29T20:12:00,10,,0,neutral,doi_tra,0
+cmt_0132,post_009,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-06-29T20:24:00,13,cmt_0131,1,positive,doi_tra,0
+cmt_0133,post_009,shop oi con size M ko?,2026-06-29T20:36:00,14,,0,neutral,doi_tra,0
+cmt_0134,post_009,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-06-29T20:48:00,0,,0,negative,doi_tra,0
+cmt_0135,post_009,"Mình đã inbox, shop kiểm tra giúp nhé",2026-06-29T21:00:00,1,,0,neutral,doi_tra,0
+cmt_0136,post_010,"Màu thực tế khác hình, hơi thất vọng",2026-06-30T21:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0137,post_010,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-30T21:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0138,post_010,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-30T21:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0139,post_010,Bao giờ có thêm màu đen vậy ạ?,2026-06-30T21:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0140,post_010,"sp ok, shop tu van nhanh, se ung ho tiep",2026-06-30T22:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0141,post_010,"Màu thực tế khác hình, hơi thất vọng",2026-06-30T22:12:00,1,cmt_0140,1,negative,giao_hang_cham,1
+cmt_0142,post_010,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-30T22:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0143,post_010,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-30T22:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0144,post_010,Bao giờ có thêm màu đen vậy ạ?,2026-06-30T22:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0145,post_010,"sp ok, shop tu van nhanh, se ung ho tiep",2026-06-30T23:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0146,post_010,"Màu thực tế khác hình, hơi thất vọng",2026-06-30T23:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0147,post_010,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-06-30T23:24:00,13,cmt_0146,1,negative,giao_hang_cham,1
+cmt_0148,post_010,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-06-30T23:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0149,post_010,Bao giờ có thêm màu đen vậy ạ?,2026-06-30T23:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0150,post_010,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-01T00:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0151,post_011,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-01T10:12:00,8,,0,positive,khuyen_mai,0
+cmt_0152,post_011,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-01T10:24:00,10,,0,positive,khuyen_mai,0
+cmt_0153,post_011,shop oi con size M ko?,2026-07-01T10:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0154,post_011,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-01T10:48:00,14,,0,positive,khuyen_mai,0
+cmt_0155,post_011,"Giao hang cham qua, minh ko nhan dc hang",2026-07-01T11:00:00,16,,0,negative,khuyen_mai,0
+cmt_0156,post_011,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-01T11:12:00,1,cmt_0155,1,positive,khuyen_mai,0
+cmt_0157,post_011,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-01T11:24:00,3,,0,positive,khuyen_mai,0
+cmt_0158,post_011,shop oi con size M ko?,2026-07-01T11:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0159,post_011,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-01T11:48:00,7,,0,positive,khuyen_mai,0
+cmt_0160,post_011,"Giao hang cham qua, minh ko nhan dc hang",2026-07-01T12:00:00,9,,0,negative,khuyen_mai,0
+cmt_0161,post_011,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-01T12:12:00,11,,0,positive,khuyen_mai,0
+cmt_0162,post_011,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-01T12:24:00,13,cmt_0161,1,positive,khuyen_mai,0
+cmt_0163,post_011,shop oi con size M ko?,2026-07-01T12:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0164,post_011,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-01T12:48:00,0,,0,positive,khuyen_mai,0
+cmt_0165,post_011,"Giao hang cham qua, minh ko nhan dc hang",2026-07-01T13:00:00,2,,0,negative,khuyen_mai,0
+cmt_0166,post_012,Có áp mã giảm giá cho đơn này không?,2026-07-02T13:12:00,7,,0,neutral,giao_hang,0
+cmt_0167,post_012,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-02T13:24:00,10,,0,positive,giao_hang,0
+cmt_0168,post_012,shop oi con size M ko?,2026-07-02T13:36:00,11,,0,neutral,giao_hang,0
+cmt_0169,post_012,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-02T13:48:00,14,,0,negative,giao_hang,0
+cmt_0170,post_012,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-02T14:00:00,15,,0,neutral,giao_hang,0
+cmt_0171,post_012,Có áp mã giảm giá cho đơn này không?,2026-07-02T14:12:00,0,cmt_0170,1,neutral,giao_hang,0
+cmt_0172,post_012,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-02T14:24:00,3,,0,positive,giao_hang,0
+cmt_0173,post_012,shop oi con size M ko?,2026-07-02T14:36:00,4,,0,neutral,giao_hang,0
+cmt_0174,post_012,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-02T14:48:00,7,,0,negative,giao_hang,0
+cmt_0175,post_012,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-02T15:00:00,8,,0,neutral,giao_hang,0
+cmt_0176,post_012,Có áp mã giảm giá cho đơn này không?,2026-07-02T15:12:00,10,,0,neutral,giao_hang,0
+cmt_0177,post_012,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-02T15:24:00,13,cmt_0176,1,positive,giao_hang,0
+cmt_0178,post_012,shop oi con size M ko?,2026-07-02T15:36:00,14,,0,neutral,giao_hang,0
+cmt_0179,post_012,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-02T15:48:00,0,,0,negative,giao_hang,0
+cmt_0180,post_012,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-02T16:00:00,1,,0,neutral,giao_hang,0
+cmt_0181,post_013,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-03T16:12:00,8,,0,positive,san_pham_moi,0
+cmt_0182,post_013,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-03T16:24:00,10,,0,positive,san_pham_moi,0
+cmt_0183,post_013,shop oi con size M ko?,2026-07-03T16:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0184,post_013,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-03T16:48:00,14,,0,positive,san_pham_moi,0
+cmt_0185,post_013,"Giao hang cham qua, minh ko nhan dc hang",2026-07-03T17:00:00,16,,0,negative,san_pham_moi,0
+cmt_0186,post_013,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-03T17:12:00,1,cmt_0185,1,positive,san_pham_moi,0
+cmt_0187,post_013,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-03T17:24:00,3,,0,positive,san_pham_moi,0
+cmt_0188,post_013,shop oi con size M ko?,2026-07-03T17:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0189,post_013,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-03T17:48:00,7,,0,positive,san_pham_moi,0
+cmt_0190,post_013,"Giao hang cham qua, minh ko nhan dc hang",2026-07-03T18:00:00,9,,0,negative,san_pham_moi,0
+cmt_0191,post_013,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-03T18:12:00,11,,0,positive,san_pham_moi,0
+cmt_0192,post_013,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-03T18:24:00,13,cmt_0191,1,positive,san_pham_moi,0
+cmt_0193,post_013,shop oi con size M ko?,2026-07-03T18:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0194,post_013,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-03T18:48:00,0,,0,positive,san_pham_moi,0
+cmt_0195,post_013,"Giao hang cham qua, minh ko nhan dc hang",2026-07-03T19:00:00,2,,0,negative,san_pham_moi,0
+cmt_0196,post_014,Có áp mã giảm giá cho đơn này không?,2026-07-04T19:12:00,7,,0,neutral,doi_tra,0
+cmt_0197,post_014,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-04T19:24:00,10,,0,positive,doi_tra,0
+cmt_0198,post_014,shop oi con size M ko?,2026-07-04T19:36:00,11,,0,neutral,doi_tra,0
+cmt_0199,post_014,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-04T19:48:00,14,,0,negative,doi_tra,0
+cmt_0200,post_014,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-04T20:00:00,15,,0,neutral,doi_tra,0
+cmt_0201,post_014,Có áp mã giảm giá cho đơn này không?,2026-07-04T20:12:00,0,cmt_0200,1,neutral,doi_tra,0
+cmt_0202,post_014,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-04T20:24:00,3,,0,positive,doi_tra,0
+cmt_0203,post_014,shop oi con size M ko?,2026-07-04T20:36:00,4,,0,neutral,doi_tra,0
+cmt_0204,post_014,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-04T20:48:00,7,,0,negative,doi_tra,0
+cmt_0205,post_014,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-04T21:00:00,8,,0,neutral,doi_tra,0
+cmt_0206,post_014,Có áp mã giảm giá cho đơn này không?,2026-07-04T21:12:00,10,,0,neutral,doi_tra,0
+cmt_0207,post_014,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-04T21:24:00,13,cmt_0206,1,positive,doi_tra,0
+cmt_0208,post_014,shop oi con size M ko?,2026-07-04T21:36:00,14,,0,neutral,doi_tra,0
+cmt_0209,post_014,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-04T21:48:00,0,,0,negative,doi_tra,0
+cmt_0210,post_014,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-04T22:00:00,1,,0,neutral,doi_tra,0
+cmt_0211,post_015,"Màu thực tế khác hình, hơi thất vọng",2026-07-05T08:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0212,post_015,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-05T08:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0213,post_015,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-05T08:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0214,post_015,Bao giờ có thêm màu đen vậy ạ?,2026-07-05T08:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0215,post_015,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-05T09:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0216,post_015,"Màu thực tế khác hình, hơi thất vọng",2026-07-05T09:12:00,1,cmt_0215,1,negative,giao_hang_cham,1
+cmt_0217,post_015,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-05T09:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0218,post_015,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-05T09:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0219,post_015,Bao giờ có thêm màu đen vậy ạ?,2026-07-05T09:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0220,post_015,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-05T10:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0221,post_015,"Màu thực tế khác hình, hơi thất vọng",2026-07-05T10:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0222,post_015,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-05T10:24:00,13,cmt_0221,1,negative,giao_hang_cham,1
+cmt_0223,post_015,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-05T10:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0224,post_015,Bao giờ có thêm màu đen vậy ạ?,2026-07-05T10:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0225,post_015,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-05T11:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0226,post_016,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-06T11:12:00,8,,0,positive,khuyen_mai,0
+cmt_0227,post_016,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-06T11:24:00,10,,0,positive,khuyen_mai,0
+cmt_0228,post_016,shop oi con size M ko?,2026-07-06T11:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0229,post_016,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-06T11:48:00,14,,0,positive,khuyen_mai,0
+cmt_0230,post_016,"Giao hang cham qua, minh ko nhan dc hang",2026-07-06T12:00:00,16,,0,negative,khuyen_mai,0
+cmt_0231,post_016,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-06T12:12:00,1,cmt_0230,1,positive,khuyen_mai,0
+cmt_0232,post_016,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-06T12:24:00,3,,0,positive,khuyen_mai,0
+cmt_0233,post_016,shop oi con size M ko?,2026-07-06T12:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0234,post_016,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-06T12:48:00,7,,0,positive,khuyen_mai,0
+cmt_0235,post_016,"Giao hang cham qua, minh ko nhan dc hang",2026-07-06T13:00:00,9,,0,negative,khuyen_mai,0
+cmt_0236,post_016,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-06T13:12:00,11,,0,positive,khuyen_mai,0
+cmt_0237,post_016,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-06T13:24:00,13,cmt_0236,1,positive,khuyen_mai,0
+cmt_0238,post_016,shop oi con size M ko?,2026-07-06T13:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0239,post_016,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-06T13:48:00,0,,0,positive,khuyen_mai,0
+cmt_0240,post_016,"Giao hang cham qua, minh ko nhan dc hang",2026-07-06T14:00:00,2,,0,negative,khuyen_mai,0
+cmt_0241,post_017,Có áp mã giảm giá cho đơn này không?,2026-07-07T14:12:00,7,,0,neutral,giao_hang,0
+cmt_0242,post_017,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-07T14:24:00,10,,0,positive,giao_hang,0
+cmt_0243,post_017,shop oi con size M ko?,2026-07-07T14:36:00,11,,0,neutral,giao_hang,0
+cmt_0244,post_017,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-07T14:48:00,14,,0,negative,giao_hang,0
+cmt_0245,post_017,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-07T15:00:00,15,,0,neutral,giao_hang,0
+cmt_0246,post_017,Có áp mã giảm giá cho đơn này không?,2026-07-07T15:12:00,0,cmt_0245,1,neutral,giao_hang,0
+cmt_0247,post_017,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-07T15:24:00,3,,0,positive,giao_hang,0
+cmt_0248,post_017,shop oi con size M ko?,2026-07-07T15:36:00,4,,0,neutral,giao_hang,0
+cmt_0249,post_017,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-07T15:48:00,7,,0,negative,giao_hang,0
+cmt_0250,post_017,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-07T16:00:00,8,,0,neutral,giao_hang,0
+cmt_0251,post_017,Có áp mã giảm giá cho đơn này không?,2026-07-07T16:12:00,10,,0,neutral,giao_hang,0
+cmt_0252,post_017,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-07T16:24:00,13,cmt_0251,1,positive,giao_hang,0
+cmt_0253,post_017,shop oi con size M ko?,2026-07-07T16:36:00,14,,0,neutral,giao_hang,0
+cmt_0254,post_017,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-07T16:48:00,0,,0,negative,giao_hang,0
+cmt_0255,post_017,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-07T17:00:00,1,,0,neutral,giao_hang,0
+cmt_0256,post_018,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-08T17:12:00,8,,0,positive,san_pham_moi,0
+cmt_0257,post_018,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-08T17:24:00,10,,0,positive,san_pham_moi,0
+cmt_0258,post_018,shop oi con size M ko?,2026-07-08T17:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0259,post_018,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-08T17:48:00,14,,0,positive,san_pham_moi,0
+cmt_0260,post_018,"Giao hang cham qua, minh ko nhan dc hang",2026-07-08T18:00:00,16,,0,negative,san_pham_moi,0
+cmt_0261,post_018,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-08T18:12:00,1,cmt_0260,1,positive,san_pham_moi,0
+cmt_0262,post_018,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-08T18:24:00,3,,0,positive,san_pham_moi,0
+cmt_0263,post_018,shop oi con size M ko?,2026-07-08T18:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0264,post_018,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-08T18:48:00,7,,0,positive,san_pham_moi,0
+cmt_0265,post_018,"Giao hang cham qua, minh ko nhan dc hang",2026-07-08T19:00:00,9,,0,negative,san_pham_moi,0
+cmt_0266,post_018,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-08T19:12:00,11,,0,positive,san_pham_moi,0
+cmt_0267,post_018,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-08T19:24:00,13,cmt_0266,1,positive,san_pham_moi,0
+cmt_0268,post_018,shop oi con size M ko?,2026-07-08T19:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0269,post_018,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-08T19:48:00,0,,0,positive,san_pham_moi,0
+cmt_0270,post_018,"Giao hang cham qua, minh ko nhan dc hang",2026-07-08T20:00:00,2,,0,negative,san_pham_moi,0
+cmt_0271,post_019,Có áp mã giảm giá cho đơn này không?,2026-07-09T20:12:00,7,,0,neutral,doi_tra,0
+cmt_0272,post_019,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-09T20:24:00,10,,0,positive,doi_tra,0
+cmt_0273,post_019,shop oi con size M ko?,2026-07-09T20:36:00,11,,0,neutral,doi_tra,0
+cmt_0274,post_019,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-09T20:48:00,14,,0,negative,doi_tra,0
+cmt_0275,post_019,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-09T21:00:00,15,,0,neutral,doi_tra,0
+cmt_0276,post_019,Có áp mã giảm giá cho đơn này không?,2026-07-09T21:12:00,0,cmt_0275,1,neutral,doi_tra,0
+cmt_0277,post_019,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-09T21:24:00,3,,0,positive,doi_tra,0
+cmt_0278,post_019,shop oi con size M ko?,2026-07-09T21:36:00,4,,0,neutral,doi_tra,0
+cmt_0279,post_019,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-09T21:48:00,7,,0,negative,doi_tra,0
+cmt_0280,post_019,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-09T22:00:00,8,,0,neutral,doi_tra,0
+cmt_0281,post_019,Có áp mã giảm giá cho đơn này không?,2026-07-09T22:12:00,10,,0,neutral,doi_tra,0
+cmt_0282,post_019,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-09T22:24:00,13,cmt_0281,1,positive,doi_tra,0
+cmt_0283,post_019,shop oi con size M ko?,2026-07-09T22:36:00,14,,0,neutral,doi_tra,0
+cmt_0284,post_019,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-09T22:48:00,0,,0,negative,doi_tra,0
+cmt_0285,post_019,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-09T23:00:00,1,,0,neutral,doi_tra,0
+cmt_0286,post_020,"Màu thực tế khác hình, hơi thất vọng",2026-07-10T09:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0287,post_020,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-10T09:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0288,post_020,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-10T09:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0289,post_020,Bao giờ có thêm màu đen vậy ạ?,2026-07-10T09:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0290,post_020,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-10T10:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0291,post_020,"Màu thực tế khác hình, hơi thất vọng",2026-07-10T10:12:00,1,cmt_0290,1,negative,giao_hang_cham,1
+cmt_0292,post_020,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-10T10:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0293,post_020,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-10T10:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0294,post_020,Bao giờ có thêm màu đen vậy ạ?,2026-07-10T10:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0295,post_020,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-10T11:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0296,post_020,"Màu thực tế khác hình, hơi thất vọng",2026-07-10T11:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0297,post_020,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-10T11:24:00,13,cmt_0296,1,negative,giao_hang_cham,1
+cmt_0298,post_020,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-10T11:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0299,post_020,Bao giờ có thêm màu đen vậy ạ?,2026-07-10T11:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0300,post_020,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-10T12:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0301,post_021,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-11T08:12:00,8,,0,positive,khuyen_mai,0
+cmt_0302,post_021,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-11T08:24:00,10,,0,positive,khuyen_mai,0
+cmt_0303,post_021,shop oi con size M ko?,2026-07-11T08:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0304,post_021,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-11T08:48:00,14,,0,positive,khuyen_mai,0
+cmt_0305,post_021,"Giao hang cham qua, minh ko nhan dc hang",2026-07-11T09:00:00,16,,0,negative,khuyen_mai,0
+cmt_0306,post_021,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-11T09:12:00,1,cmt_0305,1,positive,khuyen_mai,0
+cmt_0307,post_021,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-11T09:24:00,3,,0,positive,khuyen_mai,0
+cmt_0308,post_021,shop oi con size M ko?,2026-07-11T09:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0309,post_021,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-11T09:48:00,7,,0,positive,khuyen_mai,0
+cmt_0310,post_021,"Giao hang cham qua, minh ko nhan dc hang",2026-07-11T10:00:00,9,,0,negative,khuyen_mai,0
+cmt_0311,post_021,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-11T10:12:00,11,,0,positive,khuyen_mai,0
+cmt_0312,post_021,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-11T10:24:00,13,cmt_0311,1,positive,khuyen_mai,0
+cmt_0313,post_021,shop oi con size M ko?,2026-07-11T10:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0314,post_021,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-11T10:48:00,0,,0,positive,khuyen_mai,0
+cmt_0315,post_021,"Giao hang cham qua, minh ko nhan dc hang",2026-07-11T11:00:00,2,,0,negative,khuyen_mai,0
+cmt_0316,post_022,Có áp mã giảm giá cho đơn này không?,2026-07-12T11:12:00,7,,0,neutral,giao_hang,0
+cmt_0317,post_022,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-12T11:24:00,10,,0,positive,giao_hang,0
+cmt_0318,post_022,shop oi con size M ko?,2026-07-12T11:36:00,11,,0,neutral,giao_hang,0
+cmt_0319,post_022,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-12T11:48:00,14,,0,negative,giao_hang,0
+cmt_0320,post_022,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-12T12:00:00,15,,0,neutral,giao_hang,0
+cmt_0321,post_022,Có áp mã giảm giá cho đơn này không?,2026-07-12T12:12:00,0,cmt_0320,1,neutral,giao_hang,0
+cmt_0322,post_022,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-12T12:24:00,3,,0,positive,giao_hang,0
+cmt_0323,post_022,shop oi con size M ko?,2026-07-12T12:36:00,4,,0,neutral,giao_hang,0
+cmt_0324,post_022,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-12T12:48:00,7,,0,negative,giao_hang,0
+cmt_0325,post_022,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-12T13:00:00,8,,0,neutral,giao_hang,0
+cmt_0326,post_022,Có áp mã giảm giá cho đơn này không?,2026-07-12T13:12:00,10,,0,neutral,giao_hang,0
+cmt_0327,post_022,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-12T13:24:00,13,cmt_0326,1,positive,giao_hang,0
+cmt_0328,post_022,shop oi con size M ko?,2026-07-12T13:36:00,14,,0,neutral,giao_hang,0
+cmt_0329,post_022,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-12T13:48:00,0,,0,negative,giao_hang,0
+cmt_0330,post_022,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-12T14:00:00,1,,0,neutral,giao_hang,0
+cmt_0331,post_023,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-13T14:12:00,8,,0,positive,san_pham_moi,0
+cmt_0332,post_023,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-13T14:24:00,10,,0,positive,san_pham_moi,0
+cmt_0333,post_023,shop oi con size M ko?,2026-07-13T14:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0334,post_023,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-13T14:48:00,14,,0,positive,san_pham_moi,0
+cmt_0335,post_023,"Giao hang cham qua, minh ko nhan dc hang",2026-07-13T15:00:00,16,,0,negative,san_pham_moi,0
+cmt_0336,post_023,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-13T15:12:00,1,cmt_0335,1,positive,san_pham_moi,0
+cmt_0337,post_023,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-13T15:24:00,3,,0,positive,san_pham_moi,0
+cmt_0338,post_023,shop oi con size M ko?,2026-07-13T15:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0339,post_023,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-13T15:48:00,7,,0,positive,san_pham_moi,0
+cmt_0340,post_023,"Giao hang cham qua, minh ko nhan dc hang",2026-07-13T16:00:00,9,,0,negative,san_pham_moi,0
+cmt_0341,post_023,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-13T16:12:00,11,,0,positive,san_pham_moi,0
+cmt_0342,post_023,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-13T16:24:00,13,cmt_0341,1,positive,san_pham_moi,0
+cmt_0343,post_023,shop oi con size M ko?,2026-07-13T16:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0344,post_023,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-13T16:48:00,0,,0,positive,san_pham_moi,0
+cmt_0345,post_023,"Giao hang cham qua, minh ko nhan dc hang",2026-07-13T17:00:00,2,,0,negative,san_pham_moi,0
+cmt_0346,post_024,Có áp mã giảm giá cho đơn này không?,2026-07-14T17:12:00,7,,0,neutral,doi_tra,0
+cmt_0347,post_024,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-14T17:24:00,10,,0,positive,doi_tra,0
+cmt_0348,post_024,shop oi con size M ko?,2026-07-14T17:36:00,11,,0,neutral,doi_tra,0
+cmt_0349,post_024,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-14T17:48:00,14,,0,negative,doi_tra,0
+cmt_0350,post_024,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-14T18:00:00,15,,0,neutral,doi_tra,0
+cmt_0351,post_024,Có áp mã giảm giá cho đơn này không?,2026-07-14T18:12:00,0,cmt_0350,1,neutral,doi_tra,0
+cmt_0352,post_024,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-14T18:24:00,3,,0,positive,doi_tra,0
+cmt_0353,post_024,shop oi con size M ko?,2026-07-14T18:36:00,4,,0,neutral,doi_tra,0
+cmt_0354,post_024,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-14T18:48:00,7,,0,negative,doi_tra,0
+cmt_0355,post_024,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-14T19:00:00,8,,0,neutral,doi_tra,0
+cmt_0356,post_024,Có áp mã giảm giá cho đơn này không?,2026-07-14T19:12:00,10,,0,neutral,doi_tra,0
+cmt_0357,post_024,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-14T19:24:00,13,cmt_0356,1,positive,doi_tra,0
+cmt_0358,post_024,shop oi con size M ko?,2026-07-14T19:36:00,14,,0,neutral,doi_tra,0
+cmt_0359,post_024,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-14T19:48:00,0,,0,negative,doi_tra,0
+cmt_0360,post_024,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-14T20:00:00,1,,0,neutral,doi_tra,0
+cmt_0361,post_025,"Màu thực tế khác hình, hơi thất vọng",2026-07-15T20:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0362,post_025,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-15T20:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0363,post_025,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-15T20:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0364,post_025,Bao giờ có thêm màu đen vậy ạ?,2026-07-15T20:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0365,post_025,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-15T21:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0366,post_025,"Màu thực tế khác hình, hơi thất vọng",2026-07-15T21:12:00,1,cmt_0365,1,negative,giao_hang_cham,1
+cmt_0367,post_025,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-15T21:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0368,post_025,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-15T21:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0369,post_025,Bao giờ có thêm màu đen vậy ạ?,2026-07-15T21:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0370,post_025,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-15T22:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0371,post_025,"Màu thực tế khác hình, hơi thất vọng",2026-07-15T22:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0372,post_025,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-15T22:24:00,13,cmt_0371,1,negative,giao_hang_cham,1
+cmt_0373,post_025,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-15T22:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0374,post_025,Bao giờ có thêm màu đen vậy ạ?,2026-07-15T22:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0375,post_025,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-15T23:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0376,post_026,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-16T09:12:00,8,,0,positive,khuyen_mai,0
+cmt_0377,post_026,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-16T09:24:00,10,,0,positive,khuyen_mai,0
+cmt_0378,post_026,shop oi con size M ko?,2026-07-16T09:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0379,post_026,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-16T09:48:00,14,,0,positive,khuyen_mai,0
+cmt_0380,post_026,"Giao hang cham qua, minh ko nhan dc hang",2026-07-16T10:00:00,16,,0,negative,khuyen_mai,0
+cmt_0381,post_026,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-16T10:12:00,1,cmt_0380,1,positive,khuyen_mai,0
+cmt_0382,post_026,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-16T10:24:00,3,,0,positive,khuyen_mai,0
+cmt_0383,post_026,shop oi con size M ko?,2026-07-16T10:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0384,post_026,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-16T10:48:00,7,,0,positive,khuyen_mai,0
+cmt_0385,post_026,"Giao hang cham qua, minh ko nhan dc hang",2026-07-16T11:00:00,9,,0,negative,khuyen_mai,0
+cmt_0386,post_026,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-16T11:12:00,11,,0,positive,khuyen_mai,0
+cmt_0387,post_026,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-16T11:24:00,13,cmt_0386,1,positive,khuyen_mai,0
+cmt_0388,post_026,shop oi con size M ko?,2026-07-16T11:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0389,post_026,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-16T11:48:00,0,,0,positive,khuyen_mai,0
+cmt_0390,post_026,"Giao hang cham qua, minh ko nhan dc hang",2026-07-16T12:00:00,2,,0,negative,khuyen_mai,0
+cmt_0391,post_027,Có áp mã giảm giá cho đơn này không?,2026-07-17T12:12:00,7,,0,neutral,giao_hang,0
+cmt_0392,post_027,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-17T12:24:00,10,,0,positive,giao_hang,0
+cmt_0393,post_027,shop oi con size M ko?,2026-07-17T12:36:00,11,,0,neutral,giao_hang,0
+cmt_0394,post_027,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-17T12:48:00,14,,0,negative,giao_hang,0
+cmt_0395,post_027,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-17T13:00:00,15,,0,neutral,giao_hang,0
+cmt_0396,post_027,Có áp mã giảm giá cho đơn này không?,2026-07-17T13:12:00,0,cmt_0395,1,neutral,giao_hang,0
+cmt_0397,post_027,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-17T13:24:00,3,,0,positive,giao_hang,0
+cmt_0398,post_027,shop oi con size M ko?,2026-07-17T13:36:00,4,,0,neutral,giao_hang,0
+cmt_0399,post_027,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-17T13:48:00,7,,0,negative,giao_hang,0
+cmt_0400,post_027,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-17T14:00:00,8,,0,neutral,giao_hang,0
+cmt_0401,post_027,Có áp mã giảm giá cho đơn này không?,2026-07-17T14:12:00,10,,0,neutral,giao_hang,0
+cmt_0402,post_027,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-17T14:24:00,13,cmt_0401,1,positive,giao_hang,0
+cmt_0403,post_027,shop oi con size M ko?,2026-07-17T14:36:00,14,,0,neutral,giao_hang,0
+cmt_0404,post_027,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-17T14:48:00,0,,0,negative,giao_hang,0
+cmt_0405,post_027,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-17T15:00:00,1,,0,neutral,giao_hang,0
+cmt_0406,post_028,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-18T15:12:00,8,,0,positive,san_pham_moi,0
+cmt_0407,post_028,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-18T15:24:00,10,,0,positive,san_pham_moi,0
+cmt_0408,post_028,shop oi con size M ko?,2026-07-18T15:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0409,post_028,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-18T15:48:00,14,,0,positive,san_pham_moi,0
+cmt_0410,post_028,"Giao hang cham qua, minh ko nhan dc hang",2026-07-18T16:00:00,16,,0,negative,san_pham_moi,0
+cmt_0411,post_028,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-18T16:12:00,1,cmt_0410,1,positive,san_pham_moi,0
+cmt_0412,post_028,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-18T16:24:00,3,,0,positive,san_pham_moi,0
+cmt_0413,post_028,shop oi con size M ko?,2026-07-18T16:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0414,post_028,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-18T16:48:00,7,,0,positive,san_pham_moi,0
+cmt_0415,post_028,"Giao hang cham qua, minh ko nhan dc hang",2026-07-18T17:00:00,9,,0,negative,san_pham_moi,0
+cmt_0416,post_028,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-18T17:12:00,11,,0,positive,san_pham_moi,0
+cmt_0417,post_028,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-18T17:24:00,13,cmt_0416,1,positive,san_pham_moi,0
+cmt_0418,post_028,shop oi con size M ko?,2026-07-18T17:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0419,post_028,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-18T17:48:00,0,,0,positive,san_pham_moi,0
+cmt_0420,post_028,"Giao hang cham qua, minh ko nhan dc hang",2026-07-18T18:00:00,2,,0,negative,san_pham_moi,0
+cmt_0421,post_029,Có áp mã giảm giá cho đơn này không?,2026-07-19T18:12:00,7,,0,neutral,doi_tra,0
+cmt_0422,post_029,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-19T18:24:00,10,,0,positive,doi_tra,0
+cmt_0423,post_029,shop oi con size M ko?,2026-07-19T18:36:00,11,,0,neutral,doi_tra,0
+cmt_0424,post_029,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-19T18:48:00,14,,0,negative,doi_tra,0
+cmt_0425,post_029,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-19T19:00:00,15,,0,neutral,doi_tra,0
+cmt_0426,post_029,Có áp mã giảm giá cho đơn này không?,2026-07-19T19:12:00,0,cmt_0425,1,neutral,doi_tra,0
+cmt_0427,post_029,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-19T19:24:00,3,,0,positive,doi_tra,0
+cmt_0428,post_029,shop oi con size M ko?,2026-07-19T19:36:00,4,,0,neutral,doi_tra,0
+cmt_0429,post_029,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-19T19:48:00,7,,0,negative,doi_tra,0
+cmt_0430,post_029,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-19T20:00:00,8,,0,neutral,doi_tra,0
+cmt_0431,post_029,Có áp mã giảm giá cho đơn này không?,2026-07-19T20:12:00,10,,0,neutral,doi_tra,0
+cmt_0432,post_029,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-19T20:24:00,13,cmt_0431,1,positive,doi_tra,0
+cmt_0433,post_029,shop oi con size M ko?,2026-07-19T20:36:00,14,,0,neutral,doi_tra,0
+cmt_0434,post_029,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-19T20:48:00,0,,0,negative,doi_tra,0
+cmt_0435,post_029,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-19T21:00:00,1,,0,neutral,doi_tra,0
+cmt_0436,post_030,"Màu thực tế khác hình, hơi thất vọng",2026-07-20T21:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0437,post_030,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-20T21:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0438,post_030,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-20T21:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0439,post_030,Bao giờ có thêm màu đen vậy ạ?,2026-07-20T21:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0440,post_030,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-20T22:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0441,post_030,"Màu thực tế khác hình, hơi thất vọng",2026-07-20T22:12:00,1,cmt_0440,1,negative,giao_hang_cham,1
+cmt_0442,post_030,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-20T22:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0443,post_030,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-20T22:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0444,post_030,Bao giờ có thêm màu đen vậy ạ?,2026-07-20T22:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0445,post_030,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-20T23:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0446,post_030,"Màu thực tế khác hình, hơi thất vọng",2026-07-20T23:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0447,post_030,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-20T23:24:00,13,cmt_0446,1,negative,giao_hang_cham,1
+cmt_0448,post_030,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-20T23:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0449,post_030,Bao giờ có thêm màu đen vậy ạ?,2026-07-20T23:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0450,post_030,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-21T00:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0451,post_031,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-21T10:12:00,8,,0,positive,khuyen_mai,0
+cmt_0452,post_031,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-21T10:24:00,10,,0,positive,khuyen_mai,0
+cmt_0453,post_031,shop oi con size M ko?,2026-07-21T10:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0454,post_031,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-21T10:48:00,14,,0,positive,khuyen_mai,0
+cmt_0455,post_031,"Giao hang cham qua, minh ko nhan dc hang",2026-07-21T11:00:00,16,,0,negative,khuyen_mai,0
+cmt_0456,post_031,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-21T11:12:00,1,cmt_0455,1,positive,khuyen_mai,0
+cmt_0457,post_031,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-21T11:24:00,3,,0,positive,khuyen_mai,0
+cmt_0458,post_031,shop oi con size M ko?,2026-07-21T11:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0459,post_031,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-21T11:48:00,7,,0,positive,khuyen_mai,0
+cmt_0460,post_031,"Giao hang cham qua, minh ko nhan dc hang",2026-07-21T12:00:00,9,,0,negative,khuyen_mai,0
+cmt_0461,post_031,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-21T12:12:00,11,,0,positive,khuyen_mai,0
+cmt_0462,post_031,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-21T12:24:00,13,cmt_0461,1,positive,khuyen_mai,0
+cmt_0463,post_031,shop oi con size M ko?,2026-07-21T12:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0464,post_031,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-21T12:48:00,0,,0,positive,khuyen_mai,0
+cmt_0465,post_031,"Giao hang cham qua, minh ko nhan dc hang",2026-07-21T13:00:00,2,,0,negative,khuyen_mai,0
+cmt_0466,post_032,Có áp mã giảm giá cho đơn này không?,2026-07-22T13:12:00,7,,0,neutral,giao_hang,0
+cmt_0467,post_032,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-22T13:24:00,10,,0,positive,giao_hang,0
+cmt_0468,post_032,shop oi con size M ko?,2026-07-22T13:36:00,11,,0,neutral,giao_hang,0
+cmt_0469,post_032,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-22T13:48:00,14,,0,negative,giao_hang,0
+cmt_0470,post_032,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-22T14:00:00,15,,0,neutral,giao_hang,0
+cmt_0471,post_032,Có áp mã giảm giá cho đơn này không?,2026-07-22T14:12:00,0,cmt_0470,1,neutral,giao_hang,0
+cmt_0472,post_032,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-22T14:24:00,3,,0,positive,giao_hang,0
+cmt_0473,post_032,shop oi con size M ko?,2026-07-22T14:36:00,4,,0,neutral,giao_hang,0
+cmt_0474,post_032,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-22T14:48:00,7,,0,negative,giao_hang,0
+cmt_0475,post_032,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-22T15:00:00,8,,0,neutral,giao_hang,0
+cmt_0476,post_032,Có áp mã giảm giá cho đơn này không?,2026-07-22T15:12:00,10,,0,neutral,giao_hang,0
+cmt_0477,post_032,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-22T15:24:00,13,cmt_0476,1,positive,giao_hang,0
+cmt_0478,post_032,shop oi con size M ko?,2026-07-22T15:36:00,14,,0,neutral,giao_hang,0
+cmt_0479,post_032,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-22T15:48:00,0,,0,negative,giao_hang,0
+cmt_0480,post_032,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-22T16:00:00,1,,0,neutral,giao_hang,0
+cmt_0481,post_033,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-23T16:12:00,8,,0,positive,san_pham_moi,0
+cmt_0482,post_033,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-23T16:24:00,10,,0,positive,san_pham_moi,0
+cmt_0483,post_033,shop oi con size M ko?,2026-07-23T16:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0484,post_033,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-23T16:48:00,14,,0,positive,san_pham_moi,0
+cmt_0485,post_033,"Giao hang cham qua, minh ko nhan dc hang",2026-07-23T17:00:00,16,,0,negative,san_pham_moi,0
+cmt_0486,post_033,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-23T17:12:00,1,cmt_0485,1,positive,san_pham_moi,0
+cmt_0487,post_033,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-23T17:24:00,3,,0,positive,san_pham_moi,0
+cmt_0488,post_033,shop oi con size M ko?,2026-07-23T17:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0489,post_033,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-23T17:48:00,7,,0,positive,san_pham_moi,0
+cmt_0490,post_033,"Giao hang cham qua, minh ko nhan dc hang",2026-07-23T18:00:00,9,,0,negative,san_pham_moi,0
+cmt_0491,post_033,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-23T18:12:00,11,,0,positive,san_pham_moi,0
+cmt_0492,post_033,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-23T18:24:00,13,cmt_0491,1,positive,san_pham_moi,0
+cmt_0493,post_033,shop oi con size M ko?,2026-07-23T18:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0494,post_033,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-23T18:48:00,0,,0,positive,san_pham_moi,0
+cmt_0495,post_033,"Giao hang cham qua, minh ko nhan dc hang",2026-07-23T19:00:00,2,,0,negative,san_pham_moi,0
+cmt_0496,post_034,Có áp mã giảm giá cho đơn này không?,2026-07-24T19:12:00,7,,0,neutral,doi_tra,0
+cmt_0497,post_034,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-24T19:24:00,10,,0,positive,doi_tra,0
+cmt_0498,post_034,shop oi con size M ko?,2026-07-24T19:36:00,11,,0,neutral,doi_tra,0
+cmt_0499,post_034,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-24T19:48:00,14,,0,negative,doi_tra,0
+cmt_0500,post_034,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-24T20:00:00,15,,0,neutral,doi_tra,0
+cmt_0501,post_034,Có áp mã giảm giá cho đơn này không?,2026-07-24T20:12:00,0,cmt_0500,1,neutral,doi_tra,0
+cmt_0502,post_034,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-24T20:24:00,3,,0,positive,doi_tra,0
+cmt_0503,post_034,shop oi con size M ko?,2026-07-24T20:36:00,4,,0,neutral,doi_tra,0
+cmt_0504,post_034,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-24T20:48:00,7,,0,negative,doi_tra,0
+cmt_0505,post_034,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-24T21:00:00,8,,0,neutral,doi_tra,0
+cmt_0506,post_034,Có áp mã giảm giá cho đơn này không?,2026-07-24T21:12:00,10,,0,neutral,doi_tra,0
+cmt_0507,post_034,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-24T21:24:00,13,cmt_0506,1,positive,doi_tra,0
+cmt_0508,post_034,shop oi con size M ko?,2026-07-24T21:36:00,14,,0,neutral,doi_tra,0
+cmt_0509,post_034,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-24T21:48:00,0,,0,negative,doi_tra,0
+cmt_0510,post_034,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-24T22:00:00,1,,0,neutral,doi_tra,0
+cmt_0511,post_035,"Màu thực tế khác hình, hơi thất vọng",2026-07-25T08:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0512,post_035,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-25T08:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0513,post_035,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-25T08:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0514,post_035,Bao giờ có thêm màu đen vậy ạ?,2026-07-25T08:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0515,post_035,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-25T09:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0516,post_035,"Màu thực tế khác hình, hơi thất vọng",2026-07-25T09:12:00,1,cmt_0515,1,negative,giao_hang_cham,1
+cmt_0517,post_035,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-25T09:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0518,post_035,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-25T09:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0519,post_035,Bao giờ có thêm màu đen vậy ạ?,2026-07-25T09:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0520,post_035,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-25T10:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0521,post_035,"Màu thực tế khác hình, hơi thất vọng",2026-07-25T10:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0522,post_035,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-25T10:24:00,13,cmt_0521,1,negative,giao_hang_cham,1
+cmt_0523,post_035,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-25T10:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0524,post_035,Bao giờ có thêm màu đen vậy ạ?,2026-07-25T10:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0525,post_035,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-25T11:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0526,post_036,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-26T11:12:00,8,,0,positive,khuyen_mai,0
+cmt_0527,post_036,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-26T11:24:00,10,,0,positive,khuyen_mai,0
+cmt_0528,post_036,shop oi con size M ko?,2026-07-26T11:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0529,post_036,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-26T11:48:00,14,,0,positive,khuyen_mai,0
+cmt_0530,post_036,"Giao hang cham qua, minh ko nhan dc hang",2026-07-26T12:00:00,16,,0,negative,khuyen_mai,0
+cmt_0531,post_036,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-26T12:12:00,1,cmt_0530,1,positive,khuyen_mai,0
+cmt_0532,post_036,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-26T12:24:00,3,,0,positive,khuyen_mai,0
+cmt_0533,post_036,shop oi con size M ko?,2026-07-26T12:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0534,post_036,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-26T12:48:00,7,,0,positive,khuyen_mai,0
+cmt_0535,post_036,"Giao hang cham qua, minh ko nhan dc hang",2026-07-26T13:00:00,9,,0,negative,khuyen_mai,0
+cmt_0536,post_036,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-26T13:12:00,11,,0,positive,khuyen_mai,0
+cmt_0537,post_036,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-26T13:24:00,13,cmt_0536,1,positive,khuyen_mai,0
+cmt_0538,post_036,shop oi con size M ko?,2026-07-26T13:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0539,post_036,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-26T13:48:00,0,,0,positive,khuyen_mai,0
+cmt_0540,post_036,"Giao hang cham qua, minh ko nhan dc hang",2026-07-26T14:00:00,2,,0,negative,khuyen_mai,0
+cmt_0541,post_037,Có áp mã giảm giá cho đơn này không?,2026-07-27T14:12:00,7,,0,neutral,giao_hang,0
+cmt_0542,post_037,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-27T14:24:00,10,,0,positive,giao_hang,0
+cmt_0543,post_037,shop oi con size M ko?,2026-07-27T14:36:00,11,,0,neutral,giao_hang,0
+cmt_0544,post_037,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-27T14:48:00,14,,0,negative,giao_hang,0
+cmt_0545,post_037,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-27T15:00:00,15,,0,neutral,giao_hang,0
+cmt_0546,post_037,Có áp mã giảm giá cho đơn này không?,2026-07-27T15:12:00,0,cmt_0545,1,neutral,giao_hang,0
+cmt_0547,post_037,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-27T15:24:00,3,,0,positive,giao_hang,0
+cmt_0548,post_037,shop oi con size M ko?,2026-07-27T15:36:00,4,,0,neutral,giao_hang,0
+cmt_0549,post_037,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-27T15:48:00,7,,0,negative,giao_hang,0
+cmt_0550,post_037,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-27T16:00:00,8,,0,neutral,giao_hang,0
+cmt_0551,post_037,Có áp mã giảm giá cho đơn này không?,2026-07-27T16:12:00,10,,0,neutral,giao_hang,0
+cmt_0552,post_037,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-27T16:24:00,13,cmt_0551,1,positive,giao_hang,0
+cmt_0553,post_037,shop oi con size M ko?,2026-07-27T16:36:00,14,,0,neutral,giao_hang,0
+cmt_0554,post_037,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-27T16:48:00,0,,0,negative,giao_hang,0
+cmt_0555,post_037,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-27T17:00:00,1,,0,neutral,giao_hang,0
+cmt_0556,post_038,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-28T17:12:00,8,,0,positive,san_pham_moi,0
+cmt_0557,post_038,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-28T17:24:00,10,,0,positive,san_pham_moi,0
+cmt_0558,post_038,shop oi con size M ko?,2026-07-28T17:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0559,post_038,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-28T17:48:00,14,,0,positive,san_pham_moi,0
+cmt_0560,post_038,"Giao hang cham qua, minh ko nhan dc hang",2026-07-28T18:00:00,16,,0,negative,san_pham_moi,0
+cmt_0561,post_038,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-28T18:12:00,1,cmt_0560,1,positive,san_pham_moi,0
+cmt_0562,post_038,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-28T18:24:00,3,,0,positive,san_pham_moi,0
+cmt_0563,post_038,shop oi con size M ko?,2026-07-28T18:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0564,post_038,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-28T18:48:00,7,,0,positive,san_pham_moi,0
+cmt_0565,post_038,"Giao hang cham qua, minh ko nhan dc hang",2026-07-28T19:00:00,9,,0,negative,san_pham_moi,0
+cmt_0566,post_038,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-28T19:12:00,11,,0,positive,san_pham_moi,0
+cmt_0567,post_038,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-28T19:24:00,13,cmt_0566,1,positive,san_pham_moi,0
+cmt_0568,post_038,shop oi con size M ko?,2026-07-28T19:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0569,post_038,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-28T19:48:00,0,,0,positive,san_pham_moi,0
+cmt_0570,post_038,"Giao hang cham qua, minh ko nhan dc hang",2026-07-28T20:00:00,2,,0,negative,san_pham_moi,0
+cmt_0571,post_039,Có áp mã giảm giá cho đơn này không?,2026-07-29T20:12:00,7,,0,neutral,doi_tra,0
+cmt_0572,post_039,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-29T20:24:00,10,,0,positive,doi_tra,0
+cmt_0573,post_039,shop oi con size M ko?,2026-07-29T20:36:00,11,,0,neutral,doi_tra,0
+cmt_0574,post_039,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-29T20:48:00,14,,0,negative,doi_tra,0
+cmt_0575,post_039,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-29T21:00:00,15,,0,neutral,doi_tra,0
+cmt_0576,post_039,Có áp mã giảm giá cho đơn này không?,2026-07-29T21:12:00,0,cmt_0575,1,neutral,doi_tra,0
+cmt_0577,post_039,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-29T21:24:00,3,,0,positive,doi_tra,0
+cmt_0578,post_039,shop oi con size M ko?,2026-07-29T21:36:00,4,,0,neutral,doi_tra,0
+cmt_0579,post_039,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-29T21:48:00,7,,0,negative,doi_tra,0
+cmt_0580,post_039,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-29T22:00:00,8,,0,neutral,doi_tra,0
+cmt_0581,post_039,Có áp mã giảm giá cho đơn này không?,2026-07-29T22:12:00,10,,0,neutral,doi_tra,0
+cmt_0582,post_039,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-29T22:24:00,13,cmt_0581,1,positive,doi_tra,0
+cmt_0583,post_039,shop oi con size M ko?,2026-07-29T22:36:00,14,,0,neutral,doi_tra,0
+cmt_0584,post_039,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-07-29T22:48:00,0,,0,negative,doi_tra,0
+cmt_0585,post_039,"Mình đã inbox, shop kiểm tra giúp nhé",2026-07-29T23:00:00,1,,0,neutral,doi_tra,0
+cmt_0586,post_040,"Màu thực tế khác hình, hơi thất vọng",2026-07-30T09:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0587,post_040,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-30T09:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0588,post_040,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-30T09:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0589,post_040,Bao giờ có thêm màu đen vậy ạ?,2026-07-30T09:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0590,post_040,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-30T10:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0591,post_040,"Màu thực tế khác hình, hơi thất vọng",2026-07-30T10:12:00,1,cmt_0590,1,negative,giao_hang_cham,1
+cmt_0592,post_040,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-30T10:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0593,post_040,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-30T10:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0594,post_040,Bao giờ có thêm màu đen vậy ạ?,2026-07-30T10:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0595,post_040,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-30T11:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0596,post_040,"Màu thực tế khác hình, hơi thất vọng",2026-07-30T11:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0597,post_040,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-07-30T11:24:00,13,cmt_0596,1,negative,giao_hang_cham,1
+cmt_0598,post_040,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-07-30T11:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0599,post_040,Bao giờ có thêm màu đen vậy ạ?,2026-07-30T11:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0600,post_040,"sp ok, shop tu van nhanh, se ung ho tiep",2026-07-30T12:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0601,post_041,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-31T08:12:00,8,,0,positive,khuyen_mai,0
+cmt_0602,post_041,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-31T08:24:00,10,,0,positive,khuyen_mai,0
+cmt_0603,post_041,shop oi con size M ko?,2026-07-31T08:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0604,post_041,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-31T08:48:00,14,,0,positive,khuyen_mai,0
+cmt_0605,post_041,"Giao hang cham qua, minh ko nhan dc hang",2026-07-31T09:00:00,16,,0,negative,khuyen_mai,0
+cmt_0606,post_041,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-31T09:12:00,1,cmt_0605,1,positive,khuyen_mai,0
+cmt_0607,post_041,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-31T09:24:00,3,,0,positive,khuyen_mai,0
+cmt_0608,post_041,shop oi con size M ko?,2026-07-31T09:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0609,post_041,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-31T09:48:00,7,,0,positive,khuyen_mai,0
+cmt_0610,post_041,"Giao hang cham qua, minh ko nhan dc hang",2026-07-31T10:00:00,9,,0,negative,khuyen_mai,0
+cmt_0611,post_041,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-07-31T10:12:00,11,,0,positive,khuyen_mai,0
+cmt_0612,post_041,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-07-31T10:24:00,13,cmt_0611,1,positive,khuyen_mai,0
+cmt_0613,post_041,shop oi con size M ko?,2026-07-31T10:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0614,post_041,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-07-31T10:48:00,0,,0,positive,khuyen_mai,0
+cmt_0615,post_041,"Giao hang cham qua, minh ko nhan dc hang",2026-07-31T11:00:00,2,,0,negative,khuyen_mai,0
+cmt_0616,post_042,Có áp mã giảm giá cho đơn này không?,2026-08-01T11:12:00,7,,0,neutral,giao_hang,0
+cmt_0617,post_042,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-01T11:24:00,10,,0,positive,giao_hang,0
+cmt_0618,post_042,shop oi con size M ko?,2026-08-01T11:36:00,11,,0,neutral,giao_hang,0
+cmt_0619,post_042,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-01T11:48:00,14,,0,negative,giao_hang,0
+cmt_0620,post_042,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-01T12:00:00,15,,0,neutral,giao_hang,0
+cmt_0621,post_042,Có áp mã giảm giá cho đơn này không?,2026-08-01T12:12:00,0,cmt_0620,1,neutral,giao_hang,0
+cmt_0622,post_042,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-01T12:24:00,3,,0,positive,giao_hang,0
+cmt_0623,post_042,shop oi con size M ko?,2026-08-01T12:36:00,4,,0,neutral,giao_hang,0
+cmt_0624,post_042,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-01T12:48:00,7,,0,negative,giao_hang,0
+cmt_0625,post_042,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-01T13:00:00,8,,0,neutral,giao_hang,0
+cmt_0626,post_042,Có áp mã giảm giá cho đơn này không?,2026-08-01T13:12:00,10,,0,neutral,giao_hang,0
+cmt_0627,post_042,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-01T13:24:00,13,cmt_0626,1,positive,giao_hang,0
+cmt_0628,post_042,shop oi con size M ko?,2026-08-01T13:36:00,14,,0,neutral,giao_hang,0
+cmt_0629,post_042,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-01T13:48:00,0,,0,negative,giao_hang,0
+cmt_0630,post_042,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-01T14:00:00,1,,0,neutral,giao_hang,0
+cmt_0631,post_043,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-02T14:12:00,8,,0,positive,san_pham_moi,0
+cmt_0632,post_043,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-02T14:24:00,10,,0,positive,san_pham_moi,0
+cmt_0633,post_043,shop oi con size M ko?,2026-08-02T14:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0634,post_043,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-02T14:48:00,14,,0,positive,san_pham_moi,0
+cmt_0635,post_043,"Giao hang cham qua, minh ko nhan dc hang",2026-08-02T15:00:00,16,,0,negative,san_pham_moi,0
+cmt_0636,post_043,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-02T15:12:00,1,cmt_0635,1,positive,san_pham_moi,0
+cmt_0637,post_043,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-02T15:24:00,3,,0,positive,san_pham_moi,0
+cmt_0638,post_043,shop oi con size M ko?,2026-08-02T15:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0639,post_043,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-02T15:48:00,7,,0,positive,san_pham_moi,0
+cmt_0640,post_043,"Giao hang cham qua, minh ko nhan dc hang",2026-08-02T16:00:00,9,,0,negative,san_pham_moi,0
+cmt_0641,post_043,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-02T16:12:00,11,,0,positive,san_pham_moi,0
+cmt_0642,post_043,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-02T16:24:00,13,cmt_0641,1,positive,san_pham_moi,0
+cmt_0643,post_043,shop oi con size M ko?,2026-08-02T16:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0644,post_043,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-02T16:48:00,0,,0,positive,san_pham_moi,0
+cmt_0645,post_043,"Giao hang cham qua, minh ko nhan dc hang",2026-08-02T17:00:00,2,,0,negative,san_pham_moi,0
+cmt_0646,post_044,Có áp mã giảm giá cho đơn này không?,2026-08-03T17:12:00,7,,0,neutral,doi_tra,0
+cmt_0647,post_044,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-03T17:24:00,10,,0,positive,doi_tra,0
+cmt_0648,post_044,shop oi con size M ko?,2026-08-03T17:36:00,11,,0,neutral,doi_tra,0
+cmt_0649,post_044,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-03T17:48:00,14,,0,negative,doi_tra,0
+cmt_0650,post_044,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-03T18:00:00,15,,0,neutral,doi_tra,0
+cmt_0651,post_044,Có áp mã giảm giá cho đơn này không?,2026-08-03T18:12:00,0,cmt_0650,1,neutral,doi_tra,0
+cmt_0652,post_044,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-03T18:24:00,3,,0,positive,doi_tra,0
+cmt_0653,post_044,shop oi con size M ko?,2026-08-03T18:36:00,4,,0,neutral,doi_tra,0
+cmt_0654,post_044,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-03T18:48:00,7,,0,negative,doi_tra,0
+cmt_0655,post_044,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-03T19:00:00,8,,0,neutral,doi_tra,0
+cmt_0656,post_044,Có áp mã giảm giá cho đơn này không?,2026-08-03T19:12:00,10,,0,neutral,doi_tra,0
+cmt_0657,post_044,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-03T19:24:00,13,cmt_0656,1,positive,doi_tra,0
+cmt_0658,post_044,shop oi con size M ko?,2026-08-03T19:36:00,14,,0,neutral,doi_tra,0
+cmt_0659,post_044,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-03T19:48:00,0,,0,negative,doi_tra,0
+cmt_0660,post_044,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-03T20:00:00,1,,0,neutral,doi_tra,0
+cmt_0661,post_045,"Màu thực tế khác hình, hơi thất vọng",2026-08-04T20:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0662,post_045,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-04T20:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0663,post_045,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-04T20:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0664,post_045,Bao giờ có thêm màu đen vậy ạ?,2026-08-04T20:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0665,post_045,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-04T21:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0666,post_045,"Màu thực tế khác hình, hơi thất vọng",2026-08-04T21:12:00,1,cmt_0665,1,negative,giao_hang_cham,1
+cmt_0667,post_045,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-04T21:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0668,post_045,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-04T21:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0669,post_045,Bao giờ có thêm màu đen vậy ạ?,2026-08-04T21:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0670,post_045,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-04T22:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0671,post_045,"Màu thực tế khác hình, hơi thất vọng",2026-08-04T22:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0672,post_045,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-04T22:24:00,13,cmt_0671,1,negative,giao_hang_cham,1
+cmt_0673,post_045,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-04T22:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0674,post_045,Bao giờ có thêm màu đen vậy ạ?,2026-08-04T22:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0675,post_045,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-04T23:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0676,post_046,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-05T09:12:00,8,,0,positive,khuyen_mai,0
+cmt_0677,post_046,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-05T09:24:00,10,,0,positive,khuyen_mai,0
+cmt_0678,post_046,shop oi con size M ko?,2026-08-05T09:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0679,post_046,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-05T09:48:00,14,,0,positive,khuyen_mai,0
+cmt_0680,post_046,"Giao hang cham qua, minh ko nhan dc hang",2026-08-05T10:00:00,16,,0,negative,khuyen_mai,0
+cmt_0681,post_046,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-05T10:12:00,1,cmt_0680,1,positive,khuyen_mai,0
+cmt_0682,post_046,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-05T10:24:00,3,,0,positive,khuyen_mai,0
+cmt_0683,post_046,shop oi con size M ko?,2026-08-05T10:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0684,post_046,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-05T10:48:00,7,,0,positive,khuyen_mai,0
+cmt_0685,post_046,"Giao hang cham qua, minh ko nhan dc hang",2026-08-05T11:00:00,9,,0,negative,khuyen_mai,0
+cmt_0686,post_046,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-05T11:12:00,11,,0,positive,khuyen_mai,0
+cmt_0687,post_046,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-05T11:24:00,13,cmt_0686,1,positive,khuyen_mai,0
+cmt_0688,post_046,shop oi con size M ko?,2026-08-05T11:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0689,post_046,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-05T11:48:00,0,,0,positive,khuyen_mai,0
+cmt_0690,post_046,"Giao hang cham qua, minh ko nhan dc hang",2026-08-05T12:00:00,2,,0,negative,khuyen_mai,0
+cmt_0691,post_047,Có áp mã giảm giá cho đơn này không?,2026-08-06T12:12:00,7,,0,neutral,giao_hang,0
+cmt_0692,post_047,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-06T12:24:00,10,,0,positive,giao_hang,0
+cmt_0693,post_047,shop oi con size M ko?,2026-08-06T12:36:00,11,,0,neutral,giao_hang,0
+cmt_0694,post_047,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-06T12:48:00,14,,0,negative,giao_hang,0
+cmt_0695,post_047,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-06T13:00:00,15,,0,neutral,giao_hang,0
+cmt_0696,post_047,Có áp mã giảm giá cho đơn này không?,2026-08-06T13:12:00,0,cmt_0695,1,neutral,giao_hang,0
+cmt_0697,post_047,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-06T13:24:00,3,,0,positive,giao_hang,0
+cmt_0698,post_047,shop oi con size M ko?,2026-08-06T13:36:00,4,,0,neutral,giao_hang,0
+cmt_0699,post_047,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-06T13:48:00,7,,0,negative,giao_hang,0
+cmt_0700,post_047,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-06T14:00:00,8,,0,neutral,giao_hang,0
+cmt_0701,post_047,Có áp mã giảm giá cho đơn này không?,2026-08-06T14:12:00,10,,0,neutral,giao_hang,0
+cmt_0702,post_047,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-06T14:24:00,13,cmt_0701,1,positive,giao_hang,0
+cmt_0703,post_047,shop oi con size M ko?,2026-08-06T14:36:00,14,,0,neutral,giao_hang,0
+cmt_0704,post_047,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-06T14:48:00,0,,0,negative,giao_hang,0
+cmt_0705,post_047,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-06T15:00:00,1,,0,neutral,giao_hang,0
+cmt_0706,post_048,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-07T15:12:00,8,,0,positive,san_pham_moi,0
+cmt_0707,post_048,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-07T15:24:00,10,,0,positive,san_pham_moi,0
+cmt_0708,post_048,shop oi con size M ko?,2026-08-07T15:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0709,post_048,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-07T15:48:00,14,,0,positive,san_pham_moi,0
+cmt_0710,post_048,"Giao hang cham qua, minh ko nhan dc hang",2026-08-07T16:00:00,16,,0,negative,san_pham_moi,0
+cmt_0711,post_048,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-07T16:12:00,1,cmt_0710,1,positive,san_pham_moi,0
+cmt_0712,post_048,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-07T16:24:00,3,,0,positive,san_pham_moi,0
+cmt_0713,post_048,shop oi con size M ko?,2026-08-07T16:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0714,post_048,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-07T16:48:00,7,,0,positive,san_pham_moi,0
+cmt_0715,post_048,"Giao hang cham qua, minh ko nhan dc hang",2026-08-07T17:00:00,9,,0,negative,san_pham_moi,0
+cmt_0716,post_048,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-07T17:12:00,11,,0,positive,san_pham_moi,0
+cmt_0717,post_048,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-07T17:24:00,13,cmt_0716,1,positive,san_pham_moi,0
+cmt_0718,post_048,shop oi con size M ko?,2026-08-07T17:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0719,post_048,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-07T17:48:00,0,,0,positive,san_pham_moi,0
+cmt_0720,post_048,"Giao hang cham qua, minh ko nhan dc hang",2026-08-07T18:00:00,2,,0,negative,san_pham_moi,0
+cmt_0721,post_049,Có áp mã giảm giá cho đơn này không?,2026-08-08T18:12:00,7,,0,neutral,doi_tra,0
+cmt_0722,post_049,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-08T18:24:00,10,,0,positive,doi_tra,0
+cmt_0723,post_049,shop oi con size M ko?,2026-08-08T18:36:00,11,,0,neutral,doi_tra,0
+cmt_0724,post_049,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-08T18:48:00,14,,0,negative,doi_tra,0
+cmt_0725,post_049,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-08T19:00:00,15,,0,neutral,doi_tra,0
+cmt_0726,post_049,Có áp mã giảm giá cho đơn này không?,2026-08-08T19:12:00,0,cmt_0725,1,neutral,doi_tra,0
+cmt_0727,post_049,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-08T19:24:00,3,,0,positive,doi_tra,0
+cmt_0728,post_049,shop oi con size M ko?,2026-08-08T19:36:00,4,,0,neutral,doi_tra,0
+cmt_0729,post_049,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-08T19:48:00,7,,0,negative,doi_tra,0
+cmt_0730,post_049,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-08T20:00:00,8,,0,neutral,doi_tra,0
+cmt_0731,post_049,Có áp mã giảm giá cho đơn này không?,2026-08-08T20:12:00,10,,0,neutral,doi_tra,0
+cmt_0732,post_049,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-08T20:24:00,13,cmt_0731,1,positive,doi_tra,0
+cmt_0733,post_049,shop oi con size M ko?,2026-08-08T20:36:00,14,,0,neutral,doi_tra,0
+cmt_0734,post_049,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-08T20:48:00,0,,0,negative,doi_tra,0
+cmt_0735,post_049,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-08T21:00:00,1,,0,neutral,doi_tra,0
+cmt_0736,post_050,"Màu thực tế khác hình, hơi thất vọng",2026-08-09T21:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0737,post_050,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-09T21:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0738,post_050,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-09T21:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0739,post_050,Bao giờ có thêm màu đen vậy ạ?,2026-08-09T21:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0740,post_050,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-09T22:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0741,post_050,"Màu thực tế khác hình, hơi thất vọng",2026-08-09T22:12:00,1,cmt_0740,1,negative,giao_hang_cham,1
+cmt_0742,post_050,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-09T22:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0743,post_050,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-09T22:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0744,post_050,Bao giờ có thêm màu đen vậy ạ?,2026-08-09T22:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0745,post_050,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-09T23:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0746,post_050,"Màu thực tế khác hình, hơi thất vọng",2026-08-09T23:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0747,post_050,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-09T23:24:00,13,cmt_0746,1,negative,giao_hang_cham,1
+cmt_0748,post_050,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-09T23:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0749,post_050,Bao giờ có thêm màu đen vậy ạ?,2026-08-09T23:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0750,post_050,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-10T00:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0751,post_051,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-10T10:12:00,8,,0,positive,khuyen_mai,0
+cmt_0752,post_051,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-10T10:24:00,10,,0,positive,khuyen_mai,0
+cmt_0753,post_051,shop oi con size M ko?,2026-08-10T10:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0754,post_051,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-10T10:48:00,14,,0,positive,khuyen_mai,0
+cmt_0755,post_051,"Giao hang cham qua, minh ko nhan dc hang",2026-08-10T11:00:00,16,,0,negative,khuyen_mai,0
+cmt_0756,post_051,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-10T11:12:00,1,cmt_0755,1,positive,khuyen_mai,0
+cmt_0757,post_051,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-10T11:24:00,3,,0,positive,khuyen_mai,0
+cmt_0758,post_051,shop oi con size M ko?,2026-08-10T11:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0759,post_051,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-10T11:48:00,7,,0,positive,khuyen_mai,0
+cmt_0760,post_051,"Giao hang cham qua, minh ko nhan dc hang",2026-08-10T12:00:00,9,,0,negative,khuyen_mai,0
+cmt_0761,post_051,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-10T12:12:00,11,,0,positive,khuyen_mai,0
+cmt_0762,post_051,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-10T12:24:00,13,cmt_0761,1,positive,khuyen_mai,0
+cmt_0763,post_051,shop oi con size M ko?,2026-08-10T12:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0764,post_051,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-10T12:48:00,0,,0,positive,khuyen_mai,0
+cmt_0765,post_051,"Giao hang cham qua, minh ko nhan dc hang",2026-08-10T13:00:00,2,,0,negative,khuyen_mai,0
+cmt_0766,post_052,Có áp mã giảm giá cho đơn này không?,2026-08-11T13:12:00,7,,0,neutral,giao_hang,0
+cmt_0767,post_052,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-11T13:24:00,10,,0,positive,giao_hang,0
+cmt_0768,post_052,shop oi con size M ko?,2026-08-11T13:36:00,11,,0,neutral,giao_hang,0
+cmt_0769,post_052,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-11T13:48:00,14,,0,negative,giao_hang,0
+cmt_0770,post_052,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-11T14:00:00,15,,0,neutral,giao_hang,0
+cmt_0771,post_052,Có áp mã giảm giá cho đơn này không?,2026-08-11T14:12:00,0,cmt_0770,1,neutral,giao_hang,0
+cmt_0772,post_052,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-11T14:24:00,3,,0,positive,giao_hang,0
+cmt_0773,post_052,shop oi con size M ko?,2026-08-11T14:36:00,4,,0,neutral,giao_hang,0
+cmt_0774,post_052,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-11T14:48:00,7,,0,negative,giao_hang,0
+cmt_0775,post_052,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-11T15:00:00,8,,0,neutral,giao_hang,0
+cmt_0776,post_052,Có áp mã giảm giá cho đơn này không?,2026-08-11T15:12:00,10,,0,neutral,giao_hang,0
+cmt_0777,post_052,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-11T15:24:00,13,cmt_0776,1,positive,giao_hang,0
+cmt_0778,post_052,shop oi con size M ko?,2026-08-11T15:36:00,14,,0,neutral,giao_hang,0
+cmt_0779,post_052,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-11T15:48:00,0,,0,negative,giao_hang,0
+cmt_0780,post_052,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-11T16:00:00,1,,0,neutral,giao_hang,0
+cmt_0781,post_053,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-12T16:12:00,8,,0,positive,san_pham_moi,0
+cmt_0782,post_053,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-12T16:24:00,10,,0,positive,san_pham_moi,0
+cmt_0783,post_053,shop oi con size M ko?,2026-08-12T16:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0784,post_053,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-12T16:48:00,14,,0,positive,san_pham_moi,0
+cmt_0785,post_053,"Giao hang cham qua, minh ko nhan dc hang",2026-08-12T17:00:00,16,,0,negative,san_pham_moi,0
+cmt_0786,post_053,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-12T17:12:00,1,cmt_0785,1,positive,san_pham_moi,0
+cmt_0787,post_053,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-12T17:24:00,3,,0,positive,san_pham_moi,0
+cmt_0788,post_053,shop oi con size M ko?,2026-08-12T17:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0789,post_053,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-12T17:48:00,7,,0,positive,san_pham_moi,0
+cmt_0790,post_053,"Giao hang cham qua, minh ko nhan dc hang",2026-08-12T18:00:00,9,,0,negative,san_pham_moi,0
+cmt_0791,post_053,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-12T18:12:00,11,,0,positive,san_pham_moi,0
+cmt_0792,post_053,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-12T18:24:00,13,cmt_0791,1,positive,san_pham_moi,0
+cmt_0793,post_053,shop oi con size M ko?,2026-08-12T18:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0794,post_053,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-12T18:48:00,0,,0,positive,san_pham_moi,0
+cmt_0795,post_053,"Giao hang cham qua, minh ko nhan dc hang",2026-08-12T19:00:00,2,,0,negative,san_pham_moi,0
+cmt_0796,post_054,Có áp mã giảm giá cho đơn này không?,2026-08-13T19:12:00,7,,0,neutral,doi_tra,0
+cmt_0797,post_054,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-13T19:24:00,10,,0,positive,doi_tra,0
+cmt_0798,post_054,shop oi con size M ko?,2026-08-13T19:36:00,11,,0,neutral,doi_tra,0
+cmt_0799,post_054,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-13T19:48:00,14,,0,negative,doi_tra,0
+cmt_0800,post_054,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-13T20:00:00,15,,0,neutral,doi_tra,0
+cmt_0801,post_054,Có áp mã giảm giá cho đơn này không?,2026-08-13T20:12:00,0,cmt_0800,1,neutral,doi_tra,0
+cmt_0802,post_054,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-13T20:24:00,3,,0,positive,doi_tra,0
+cmt_0803,post_054,shop oi con size M ko?,2026-08-13T20:36:00,4,,0,neutral,doi_tra,0
+cmt_0804,post_054,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-13T20:48:00,7,,0,negative,doi_tra,0
+cmt_0805,post_054,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-13T21:00:00,8,,0,neutral,doi_tra,0
+cmt_0806,post_054,Có áp mã giảm giá cho đơn này không?,2026-08-13T21:12:00,10,,0,neutral,doi_tra,0
+cmt_0807,post_054,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-13T21:24:00,13,cmt_0806,1,positive,doi_tra,0
+cmt_0808,post_054,shop oi con size M ko?,2026-08-13T21:36:00,14,,0,neutral,doi_tra,0
+cmt_0809,post_054,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-13T21:48:00,0,,0,negative,doi_tra,0
+cmt_0810,post_054,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-13T22:00:00,1,,0,neutral,doi_tra,0
+cmt_0811,post_055,"Màu thực tế khác hình, hơi thất vọng",2026-08-14T08:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0812,post_055,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-14T08:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0813,post_055,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-14T08:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0814,post_055,Bao giờ có thêm màu đen vậy ạ?,2026-08-14T08:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0815,post_055,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-14T09:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0816,post_055,"Màu thực tế khác hình, hơi thất vọng",2026-08-14T09:12:00,1,cmt_0815,1,negative,giao_hang_cham,1
+cmt_0817,post_055,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-14T09:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0818,post_055,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-14T09:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0819,post_055,Bao giờ có thêm màu đen vậy ạ?,2026-08-14T09:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0820,post_055,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-14T10:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0821,post_055,"Màu thực tế khác hình, hơi thất vọng",2026-08-14T10:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0822,post_055,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-14T10:24:00,13,cmt_0821,1,negative,giao_hang_cham,1
+cmt_0823,post_055,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-14T10:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0824,post_055,Bao giờ có thêm màu đen vậy ạ?,2026-08-14T10:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0825,post_055,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-14T11:00:00,2,,0,positive,giao_hang_cham,0
+cmt_0826,post_056,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-15T11:12:00,8,,0,positive,khuyen_mai,0
+cmt_0827,post_056,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-15T11:24:00,10,,0,positive,khuyen_mai,0
+cmt_0828,post_056,shop oi con size M ko?,2026-08-15T11:36:00,11,,0,neutral,khuyen_mai,0
+cmt_0829,post_056,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-15T11:48:00,14,,0,positive,khuyen_mai,0
+cmt_0830,post_056,"Giao hang cham qua, minh ko nhan dc hang",2026-08-15T12:00:00,16,,0,negative,khuyen_mai,0
+cmt_0831,post_056,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-15T12:12:00,1,cmt_0830,1,positive,khuyen_mai,0
+cmt_0832,post_056,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-15T12:24:00,3,,0,positive,khuyen_mai,0
+cmt_0833,post_056,shop oi con size M ko?,2026-08-15T12:36:00,4,,0,neutral,khuyen_mai,0
+cmt_0834,post_056,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-15T12:48:00,7,,0,positive,khuyen_mai,0
+cmt_0835,post_056,"Giao hang cham qua, minh ko nhan dc hang",2026-08-15T13:00:00,9,,0,negative,khuyen_mai,0
+cmt_0836,post_056,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-15T13:12:00,11,,0,positive,khuyen_mai,0
+cmt_0837,post_056,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-15T13:24:00,13,cmt_0836,1,positive,khuyen_mai,0
+cmt_0838,post_056,shop oi con size M ko?,2026-08-15T13:36:00,14,,0,neutral,khuyen_mai,0
+cmt_0839,post_056,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-15T13:48:00,0,,0,positive,khuyen_mai,0
+cmt_0840,post_056,"Giao hang cham qua, minh ko nhan dc hang",2026-08-15T14:00:00,2,,0,negative,khuyen_mai,0
+cmt_0841,post_057,Có áp mã giảm giá cho đơn này không?,2026-08-16T14:12:00,7,,0,neutral,giao_hang,0
+cmt_0842,post_057,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-16T14:24:00,10,,0,positive,giao_hang,0
+cmt_0843,post_057,shop oi con size M ko?,2026-08-16T14:36:00,11,,0,neutral,giao_hang,0
+cmt_0844,post_057,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-16T14:48:00,14,,0,negative,giao_hang,0
+cmt_0845,post_057,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-16T15:00:00,15,,0,neutral,giao_hang,0
+cmt_0846,post_057,Có áp mã giảm giá cho đơn này không?,2026-08-16T15:12:00,0,cmt_0845,1,neutral,giao_hang,0
+cmt_0847,post_057,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-16T15:24:00,3,,0,positive,giao_hang,0
+cmt_0848,post_057,shop oi con size M ko?,2026-08-16T15:36:00,4,,0,neutral,giao_hang,0
+cmt_0849,post_057,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-16T15:48:00,7,,0,negative,giao_hang,0
+cmt_0850,post_057,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-16T16:00:00,8,,0,neutral,giao_hang,0
+cmt_0851,post_057,Có áp mã giảm giá cho đơn này không?,2026-08-16T16:12:00,10,,0,neutral,giao_hang,0
+cmt_0852,post_057,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-16T16:24:00,13,cmt_0851,1,positive,giao_hang,0
+cmt_0853,post_057,shop oi con size M ko?,2026-08-16T16:36:00,14,,0,neutral,giao_hang,0
+cmt_0854,post_057,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-16T16:48:00,0,,0,negative,giao_hang,0
+cmt_0855,post_057,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-16T17:00:00,1,,0,neutral,giao_hang,0
+cmt_0856,post_058,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-17T17:12:00,8,,0,positive,san_pham_moi,0
+cmt_0857,post_058,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-17T17:24:00,10,,0,positive,san_pham_moi,0
+cmt_0858,post_058,shop oi con size M ko?,2026-08-17T17:36:00,11,,0,neutral,san_pham_moi,0
+cmt_0859,post_058,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-17T17:48:00,14,,0,positive,san_pham_moi,0
+cmt_0860,post_058,"Giao hang cham qua, minh ko nhan dc hang",2026-08-17T18:00:00,16,,0,negative,san_pham_moi,0
+cmt_0861,post_058,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-17T18:12:00,1,cmt_0860,1,positive,san_pham_moi,0
+cmt_0862,post_058,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-17T18:24:00,3,,0,positive,san_pham_moi,0
+cmt_0863,post_058,shop oi con size M ko?,2026-08-17T18:36:00,4,,0,neutral,san_pham_moi,0
+cmt_0864,post_058,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-17T18:48:00,7,,0,positive,san_pham_moi,0
+cmt_0865,post_058,"Giao hang cham qua, minh ko nhan dc hang",2026-08-17T19:00:00,9,,0,negative,san_pham_moi,0
+cmt_0866,post_058,"Màu bên ngoài giống hình, mặc lên rất xinh",2026-08-17T19:12:00,11,,0,positive,san_pham_moi,0
+cmt_0867,post_058,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-17T19:24:00,13,cmt_0866,1,positive,san_pham_moi,0
+cmt_0868,post_058,shop oi con size M ko?,2026-08-17T19:36:00,14,,0,neutral,san_pham_moi,0
+cmt_0869,post_058,"Mình mua lần 2 rồi, chất lượng vẫn ổn áp nha",2026-08-17T19:48:00,0,,0,positive,san_pham_moi,0
+cmt_0870,post_058,"Giao hang cham qua, minh ko nhan dc hang",2026-08-17T20:00:00,2,,0,negative,san_pham_moi,0
+cmt_0871,post_059,Có áp mã giảm giá cho đơn này không?,2026-08-18T20:12:00,7,,0,neutral,doi_tra,0
+cmt_0872,post_059,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-18T20:24:00,10,,0,positive,doi_tra,0
+cmt_0873,post_059,shop oi con size M ko?,2026-08-18T20:36:00,11,,0,neutral,doi_tra,0
+cmt_0874,post_059,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-18T20:48:00,14,,0,negative,doi_tra,0
+cmt_0875,post_059,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-18T21:00:00,15,,0,neutral,doi_tra,0
+cmt_0876,post_059,Có áp mã giảm giá cho đơn này không?,2026-08-18T21:12:00,0,cmt_0875,1,neutral,doi_tra,0
+cmt_0877,post_059,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-18T21:24:00,3,,0,positive,doi_tra,0
+cmt_0878,post_059,shop oi con size M ko?,2026-08-18T21:36:00,4,,0,neutral,doi_tra,0
+cmt_0879,post_059,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-18T21:48:00,7,,0,negative,doi_tra,0
+cmt_0880,post_059,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-18T22:00:00,8,,0,neutral,doi_tra,0
+cmt_0881,post_059,Có áp mã giảm giá cho đơn này không?,2026-08-18T22:12:00,10,,0,neutral,doi_tra,0
+cmt_0882,post_059,"Shop phản hồi nhanh, xử lý đơn rất chuyên nghiệp",2026-08-18T22:24:00,13,cmt_0881,1,positive,doi_tra,0
+cmt_0883,post_059,shop oi con size M ko?,2026-08-18T22:36:00,14,,0,neutral,doi_tra,0
+cmt_0884,post_059,"Sản phẩm bị lỗi, nhắn shop chưa thấy phản hồi",2026-08-18T22:48:00,0,,0,negative,doi_tra,0
+cmt_0885,post_059,"Mình đã inbox, shop kiểm tra giúp nhé",2026-08-18T23:00:00,1,,0,neutral,doi_tra,0
+cmt_0886,post_060,"Màu thực tế khác hình, hơi thất vọng",2026-08-19T09:12:00,8,,0,negative,giao_hang_cham,1
+cmt_0887,post_060,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-19T09:24:00,10,,0,negative,giao_hang_cham,1
+cmt_0888,post_060,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-19T09:36:00,12,,0,negative,giao_hang_cham,1
+cmt_0889,post_060,Bao giờ có thêm màu đen vậy ạ?,2026-08-19T09:48:00,13,,0,neutral,giao_hang_cham,0
+cmt_0890,post_060,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-19T10:00:00,16,,0,positive,giao_hang_cham,0
+cmt_0891,post_060,"Màu thực tế khác hình, hơi thất vọng",2026-08-19T10:12:00,1,cmt_0890,1,negative,giao_hang_cham,1
+cmt_0892,post_060,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-19T10:24:00,3,,0,negative,giao_hang_cham,1
+cmt_0893,post_060,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-19T10:36:00,5,,0,negative,giao_hang_cham,1
+cmt_0894,post_060,Bao giờ có thêm màu đen vậy ạ?,2026-08-19T10:48:00,6,,0,neutral,giao_hang_cham,0
+cmt_0895,post_060,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-19T11:00:00,9,,0,positive,giao_hang_cham,0
+cmt_0896,post_060,"Màu thực tế khác hình, hơi thất vọng",2026-08-19T11:12:00,11,,0,negative,giao_hang_cham,1
+cmt_0897,post_060,Đóng gói chưa kỹ nên hộp bị móp khi nhận,2026-08-19T11:24:00,13,cmt_0896,1,negative,giao_hang_cham,1
+cmt_0898,post_060,Mình đặt 5 ngày rồi vẫn chưa nhận được hàng 😡,2026-08-19T11:36:00,15,,0,negative,giao_hang_cham,1
+cmt_0899,post_060,Bao giờ có thêm màu đen vậy ạ?,2026-08-19T11:48:00,16,,0,neutral,giao_hang_cham,0
+cmt_0900,post_060,"sp ok, shop tu van nhanh, se ung ho tiep",2026-08-19T12:00:00,2,,0,positive,giao_hang_cham,0
