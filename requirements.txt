@@ -6,3 +6,4 @@ scikit-learn>=1.8
 streamlit>=1.45
 colorama>=0.4.6; platform_system == "Windows"
 APScheduler>=3.11
+pywebview>=6.0; platform_system == "Windows"

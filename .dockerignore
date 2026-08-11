@@ -1,0 +1,11 @@
+.git
+.github
+.claude
+.agents
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+data/real/.vihsd_cache/
+Vietnamese-Sentiment-Analysis/.git

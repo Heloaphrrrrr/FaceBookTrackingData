@@ -161,6 +161,33 @@ python -m streamlit run src/dashboard/streamlit_app.py
 
 Open `http://localhost:8501`. The dashboard includes shared filters and views for overview, sentiment, topics, anomaly alerts, engagement prediction, posting recommendations, and pipeline history.
 
+### Desktop app
+
+`desktop_app.py` runs the same dashboard inside a native desktop window (via `pywebview`) instead of a browser tab:
+
+```powershell
+python desktop_app.py
+```
+
+Or double-click `run_desktop_app.bat` on Windows. Closing the window stops the underlying Streamlit server automatically.
+
+### Docker
+
+Run the dashboard in a container, without installing Python locally:
+
+```powershell
+docker compose up --build dashboard
+```
+
+Open `http://localhost:8501`. `data/`, `models_artifacts/`, `reports/`, and `outputs/` are bind-mounted, so the SQLite DB and generated artifacts persist on the host across container restarts.
+
+Run any one-off pipeline command inside the same image via the `cli` service:
+
+```powershell
+docker compose run --rm cli -m src.pipeline.daily_update
+docker compose run --rm cli -m unittest discover -s tests
+```
+
 ## Phase 9 - Automation
 
 Run the complete daily pipeline manually:

@@ -1,0 +1,21 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./models_artifacts:/app/models_artifacts
+      - ./reports:/app/reports
+      - ./outputs:/app/outputs
+    restart: unless-stopped
+
+  cli:
+    build: .
+    profiles: ["cli"]
+    volumes:
+      - ./data:/app/data
+      - ./models_artifacts:/app/models_artifacts
+      - ./reports:/app/reports
+      - ./outputs:/app/outputs
+    entrypoint: ["python"]
