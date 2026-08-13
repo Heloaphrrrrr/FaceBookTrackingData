@@ -1,5 +1,5 @@
 {
-  "version": "baseline_20260711_131424",
+  "version": "baseline_20260813_182719",
   "page_id": "page_001",
   "draft_key": "8c7a56682311",
   "strategy": "engagement_model_blend",
@@ -12,8 +12,8 @@
       "day_of_week": 2,
       "day_name": "Thu 4",
       "hour_of_day": 21,
-      "predicted_engagement": 478.2262209410627,
-      "model_prediction": 485.581942842995,
+      "predicted_engagement": 478.84391726167814,
+      "model_prediction": 486.3540632437643,
       "historical_score": 448.80333333333334
     },
     {
@@ -21,8 +21,8 @@
       "day_of_week": 4,
       "day_name": "Thu 6",
       "hour_of_day": 21,
-      "predicted_engagement": 477.975804274396,
-      "model_prediction": 485.581942842995,
+      "predicted_engagement": 478.59350059501145,
+      "model_prediction": 486.3540632437643,
       "historical_score": 447.55125
     },
     {
@@ -30,8 +30,8 @@
       "day_of_week": 3,
       "day_name": "Thu 5",
       "hour_of_day": 21,
-      "predicted_engagement": 477.63830427439603,
-      "model_prediction": 485.581942842995,
+      "predicted_engagement": 478.25600059501147,
+      "model_prediction": 486.3540632437643,
       "historical_score": 445.86375
     },
     {
@@ -39,8 +39,8 @@
       "day_of_week": 1,
       "day_name": "Thu 3",
       "hour_of_day": 21,
-      "predicted_engagement": 477.56288760772935,
-      "model_prediction": 485.581942842995,
+      "predicted_engagement": 478.1805839283448,
+      "model_prediction": 486.3540632437643,
       "historical_score": 445.4866666666666
     },
     {
@@ -48,8 +48,8 @@
       "day_of_week": 2,
       "day_name": "Thu 4",
       "hour_of_day": 9,
-      "predicted_engagement": 476.77268484364777,
-      "model_prediction": 489.8243977212264,
+      "predicted_engagement": 477.82132566863964,
+      "model_prediction": 491.13519875246624,
       "historical_score": 424.5658333333333
     }
   ]
