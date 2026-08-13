@@ -1,5 +1,5 @@
 {
-  "version": "baseline_20260803_160510",
+  "version": "baseline_20260814_054854",
   "model_name": "hybrid_isolation_forest_business_rule",
   "post_count": 60,
   "feature_names": [
@@ -135,5 +135,9 @@
       "reason": "angry_count cao bat thuong (29); sad_count cao bat thuong (23)",
       "is_anomaly_seed": 1
     }
+  ],
+  "known_limitations": [
+    "precision/recall/F1 above are computed against mock is_anomaly_seed labels, not human-reviewed real incidents.",
+    "Hybrid rule thresholds were tuned to match the mock crisis scenarios and have not been validated against organic anomalies in real fanpage data."
   ]
 }

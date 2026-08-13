@@ -1,5 +1,5 @@
 {
-  "version": "baseline_20260803_160510",
+  "version": "baseline_20260814_054853",
   "model_name": "tfidf_nmf",
   "topic_count": 5,
   "document_count": 60,
@@ -91,5 +91,9 @@
       ],
       "document_count": 12
     }
+  ],
+  "known_limitations": [
+    "adjusted_rand_index_seed and mean_topic_confidence are computed against mock topic_seed labels generated from a clear per-page template, so they overstate topic coherence on real, noisier fanpage text.",
+    "Topic count (5) and topic names are fixed a priori rather than learned; requires manual coherence review once real fanpage text is used."
   ]
 }
