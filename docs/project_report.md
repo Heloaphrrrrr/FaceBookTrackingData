@@ -6,7 +6,7 @@
 
 Phiên bản MVP dùng dữ liệu CSV mô phỏng để demo ổn định, SQLite để lưu trữ, scikit-learn cho các baseline và APScheduler cho tự động hóa. Facebook Graph API được xác định là nguồn tích hợp sau khi có page/token/quyền hợp lệ. Hệ thống không bypass đăng nhập, không dùng cookie cá nhân và không thu thập profile cá nhân hàng loạt.
 
-Snapshot thực nghiệm hiện tại gồm 3 fanpage, 60 bài viết và 900 bình luận. Sentiment baseline đạt macro F1 0,7001; topic modeling đạt ARI seed 1,0000 trên dữ liệu mô phỏng; Isolation Forest anomaly đạt F1 0,9167; engagement baseline đạt MAE 74,18, RMSE 82,59, R² 0,3682 và Spearman 0,9352. Các kết quả hoàn hảo trên seed mô phỏng không được xem là bằng chứng cho hiệu năng production.
+Snapshot thực nghiệm hiện tại gồm 3 fanpage, 60 bài viết và 900 bình luận. Sentiment baseline đạt macro F1 0,7001; topic modeling đạt ARI seed 1,0000 trên dữ liệu mô phỏng; Isolation Forest anomaly đạt F1 0,9167; engagement baseline đạt MAE 73,77, RMSE 82,22, R² 0,3738 và Spearman 0,9296. Các kết quả hoàn hảo trên seed mô phỏng không được xem là bằng chứng cho hiệu năng production.
 
 ## 1. Lý Do Chọn Đề Tài
 
@@ -186,10 +186,10 @@ Random Forest và Gradient Boosting được so sánh. Best model là Gradient B
 
 | Metric | Kết quả |
 |---|---:|
-| MAE | 74,18 |
-| RMSE | 82,59 |
-| R² | 0,3682 |
-| Spearman | 0,9352 |
+| MAE | 73,77 |
+| RMSE | 82,22 |
+| R² | 0,3738 |
+| Spearman | 0,9296 |
 
 Spearman cao cho thấy model xếp hạng tương đối tốt hơn khả năng dự đoán giá trị tuyệt đối.
 
@@ -263,7 +263,7 @@ Hai pipeline đã được smoke-test end-to-end trên database hiện tại.
 | Sentiment | TF-IDF + Logistic Regression | Macro F1 0,7001 | Baseline chạy ổn |
 | Topic | TF-IDF + NMF | ARI seed 1,0000 | Cần dữ liệu thật |
 | Anomaly | Isolation Forest + rules | IF F1 0,9167 | Hybrid phụ thuộc mock seed |
-| Engagement | Gradient Boosting | R² 0,3682; Spearman 0,9352 | Cần sửa leakage protocol |
+| Engagement | Gradient Boosting | R² 0,3738; Spearman 0,9296 | Leakage protocol đã sửa |
 | Recommendation | Model blend/fallback | 126 slots | Chạy được |
 | Dashboard | Streamlit + Plotly | AppTest không exception | Chạy local |
 | Automation | APScheduler | Daily/retrain success | Chạy được |

@@ -65,7 +65,7 @@ Việc mọi file đều tự ghi rõ **hạn chế và finding chưa đóng** (
 | Sentiment | TF-IDF + Logistic Regression | Macro F1 = 0,7001; Negative recall = 0,6914 | Test set 1.050 mẫu |
 | Topic | TF-IDF + NMF, 5 topic | ARI seed = 1,0 | Cao vì seed rõ, cần kiểm chứng với dữ liệu thật |
 | Anomaly | Isolation Forest | F1 = 0,9167 | Hybrid (kèm rule) đạt F1 = 1,0 trên mock seed |
-| Engagement | Gradient Boosting | R² = 0,3682; Spearman = 0,9352 | 3 finding leakage đã xử lý (mục 7); giá trị test-split không đổi |
+| Engagement | Gradient Boosting | R² = 0,3738; Spearman = 0,9296 | 3 finding leakage đã xử lý (mục 7); giá trị test-split không đổi |
 | Recommendation | Blend model 80% + historical 20% | 126 slot/tuần | Chạy được, có fallback |
 
 ## 5. Điểm mạnh
