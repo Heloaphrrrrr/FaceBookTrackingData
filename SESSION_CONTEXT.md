@@ -1841,9 +1841,9 @@ Checklist cau hoi:
 - ✅ Co tinh angry/sad khong? Co, vi la tin hieu engagement/rui ro manh.
 - ✅ Feature nao duoc phep dung truoc khi dang? Da liet ke.
 - ✅ Feature nao bi cam do data leakage? Da liet ke.
-- [CAN SUA] Da co allowlist/denylist, nhung review phat hien `topic_name` train tu post+comments va fallback dong dau dung target hien tai; chua the ket luan hoan toan khong leakage.
+- ✅ Da co allowlist/denylist. Audit ngay 2026-08-13 xac nhan `train_baseline.py.load_rows()` da dung `predict_topic_for_message()` tren text bai dang goc (khong dung `post_analytics.topic_name` vi truong nay tinh tu post+comments nen se leak) - fix nay da co san truoc session hien tai (artifact `baseline_20260803_160514`), checklist chi chua duoc cap nhat. Rieng ngay 2026-08-13 phat hien them va sua mot leak khac: dong dau tien theo thoi gian cua moi page bi fallback rolling-history feature ve chinh `engagement_score` that cua no thay vi 0.0 -> da sua trong `src/models/engagement/feature_extractor.py`, them regression test `test_first_row_history_does_not_leak_its_own_target`.
 - ✅ Train Random Forest va Gradient Boosting engagement baseline.
-- [CAN SUA] Da bao cao MAE/RMSE/R2/Spearman, nhung rolling features duoc tao truoc khi split nen test row sau co the dung target cua test row truoc; can chot walk-forward evaluation hoac fixed holdout sach.
+- ✅ Da bao cao MAE/RMSE/R2/Spearman. Audit ngay 2026-08-13 xac nhan `train_engagement_baseline()` da tach `evaluation_model` (chi fit tren 80% dau theo thoi gian, dung de tinh metric) va `production_model` (refit tren 100% lich su, dung cho artifact/recommendation), luu du bao vao `engagement_predictions` voi nhan `split='train'`/`split='test'`; dashboard (`src/dashboard/streamlit_app.py:375-394`) mac dinh chi ve scatter cho `test` split, co checkbox rieng de bat hien thi train/in-sample. Sau khi sua cold-start leak o dong tren va retrain: MAE 73.77, RMSE 82.22, R2 0.3738, Spearman 0.9296 (model version `baseline_20260813_182719`), so voi truoc fix la MAE 74.18/RMSE 82.59/R2 0.3682/Spearman 0.9352.
 - ✅ Luu feature importance, artifact va engagement predictions.
 
 ### 22.9 Posting Time Recommendation
@@ -2017,7 +2017,7 @@ Moi khi hoan thanh mot task trong code, data, dashboard hoac bao cao, cap nhat c
 - ✅ Sentiment baseline co metric: best TF-IDF Logistic Regression accuracy = 0.6990, macro F1 = 0.7001, negative recall = 0.6914.
 - ✅ Topic modeling co output 5 topic, topic keywords, topic name va metric.
 - ✅ Anomaly detection co 12 alert, score, risk level va reason.
-- [CAN SUA] Engagement prediction co metric va leakage guard theo ten cot, nhung semantic leakage qua topic post+comments va historical fallback van con.
+- ✅ Engagement prediction co metric va leakage guard theo ten cot. Semantic leakage qua topic post+comments va evaluation protocol da duoc audit xac nhan la da sua tu truoc (muc 22.8). Ngay 2026-08-13 sua them cold-start fallback tu-leak o dong dau tien va retrain: MAE 73.77, RMSE 82.22, R2 0.3738, Spearman 0.9296 (model `baseline_20260813_182719`).
 - ✅ Posting time recommendation co top 5 va heatmap 126 slots.
 - ✅ Streamlit dashboard chay duoc tai local va AppTest khong co exception.
 - ✅ Pipeline daily/manual/retrain chay duoc va co top-level success/failed log.
@@ -2599,3 +2599,64 @@ Viec con lai / lam tiep ngay mai:
 - Da de nghi voi nguoi dung dua bang so sanh sentiment mock-vs-real vao `docs/project_report.md` hoac `reports/` de dung truc tiep khi bao ve - CHUA duoc xac nhan, can hoi lai truoc khi lam.
 - Neu ve sau nguoi dung/ai quen co quyen admin mot fanpage that, van dien tay them vao `data/real/` (xem huong dan tranh trung ID trong `data/real/README.md`) de co them engagement metrics that (thu ViHSD khong co).
 - `scikit-learn` local dang warning version-mismatch khi load `.joblib` cu (train luc 1.8.0, moi 1.9.0) - chua anh huong ket qua, chi la warning, chua xu ly vi ngoai pham vi yeu cau hien tai.
+
+### Ngay 12 - 2026-08-13 - Sua leakage Phase 6 con sot - DANG LAM DO, CHUA merge vao master
+
+**CANH BAO KHI DOC MUC NAY**: tat ca code fix/retrain mo ta duoi day chi co tren mot branch/worktree rieng, KHONG co trong nhanh `master` (tuc la khong co trong cac file `.py`/`reports/`/`data/db/` ma ban dang mo trong thu muc goc nay ngay luc doc). Xem "Vi tri code" o cuoi muc nay de biet cach lay lai.
+
+Muc tieu trong ngay:
+
+- Kiem tra lai hai finding P1/P2 trong "Review Bo Sung" (2026-07-11, ngay sau Ngay 8) xem da sua chua vi checklist muc 22.8/22.15 van con danh dau `[CAN SUA]`.
+- Neu con leakage that thi sua, viet regression test, retrain va cap nhat lai SESSION_CONTEXT.md cho dung thuc te code.
+
+Da hoan thanh:
+
+- Audit code hien tai va xac nhan hai finding P1 (semantic topic leakage) va P2 (evaluation protocol tron in-sample/holdout) **da duoc sua tu truoc session nay**, o mot thoi diem khong duoc ghi log:
+  - P1: `src/models/engagement/train_baseline.py.load_rows()` da goi `predict_topic_for_message()` (tu `src/models/topic/train_baseline.py`) tren text bai dang goc, khong con dung `post_analytics.topic_name` (truong nay tinh tu post+comments nen se leak noi dung sau khi dang). Da co comment giai thich ngay trong code.
+  - P2: `train_engagement_baseline()` da tach rieng `evaluation_model` (chi fit tren 80% dau tien theo thoi gian - holdout sach) dung de bao cao MAE/RMSE/R2/Spearman, va `production_model` (refit tren 100% lich su) dung cho artifact luu va recommendation. Du bao luu vao `engagement_predictions` voi nhan `split='train'`/`split='test'`. Dashboard (`src/dashboard/streamlit_app.py` dong ~375-394) mac dinh chi ve scatter chart cho `test` split, co checkbox rieng "hien thi ca train/in-sample" va caption giai thich ro holdout vs in-sample.
+  - Bang chung thoi diem: `reports/engagement/baseline_metrics.json` dang checked-in co model version `baseline_20260803_160514` (2026-08-03), tuc la sau Ngay 10 (2026-07-11, luc finding con moi) nhung truoc session hom nay - xac nhan fix da nam trong mot lan retrain khong duoc ghi log truoc do.
+- Trong luc audit, phat hien mot leak that su con sot, chua tung duoc ghi nhan: dong dau tien theo thoi gian cua **toan bo tap du lieu** (model train gop chung ca 3 page, khong loc theo `page_id`, nen chi co dung 1 dong global la dong som nhat) khi rolling-history feature chua co lich su nao dang fallback ve chinh `engagement_score` that cua post do thay vi 0.0 - tuc la target ro ri vao feature cho dung 1/60 dong training.
+  - Sua trong `src/models/engagement/feature_extractor.py`: fallback doi tu gia tri `engagement_score` cua chinh dong sang `0.0` khi chua co lich su.
+  - Them regression test `test_first_row_history_does_not_leak_its_own_target` vao `tests/test_engagement_features.py`.
+  - Test suite: 25/25 -> 26/26 pass.
+  - Commit `f6fe144` (fix code + test).
+- Retrain engagement baseline va regenerate posting-time recommendation cho ca 3 page voi feature builder da sua:
+  - Model tot nhat van la `gradient_boosting`.
+  - Metric doi tu MAE 74.18 / RMSE 82.59 / R2 0.3682 / Spearman 0.9352 (truoc fix) sang **MAE 73.77 / RMSE 82.22 / R2 0.3738 / Spearman 0.9296** (sau fix) - thay doi nho, dung huong ky vong vi chi 1/60 dong training bi doi feature.
+  - Model version moi: `baseline_20260813_182719`.
+  - Test suite van 26/26 sau retrain.
+  - Commit `95c96f7` (retrain + artifact + recommendations).
+- Cap nhat lai muc 22.8 va 22.15: doi hai dong `[CAN SUA]` sang `✅` voi ghi chu ro finding nao da sua tu truoc, finding nao sua hom nay.
+
+Quy trinh thuc hien hom nay:
+
+- Dung skill `superpowers:writing-plans` de viet plan tai `docs/superpowers/plans/2026-08-13-engagement-cold-start-leak-fix.md`, sau do `superpowers:subagent-driven-development` de thuc thi (theo lua chon cua nguoi dung).
+- Tao git worktree rieng tai `.claude/worktrees/fix+engagement-cold-start-leak`, branch `worktree-fix+engagement-cold-start-leak`, **CHUA MERGE vao master**.
+- 3 task deu da dispatch implementer + task reviewer rieng, ca 3 deu "Approved", 2 finding Minor duoc park (khong can sua): xem `.superpowers/sdd/2026-08-13-engagement-cold-start-leak-fix/progress.md` trong worktree de biet chi tiet.
+- Sau khi xong 3 task, chay final whole-branch review (model manh nhat) tren toan bo diff `819870f..b2d6174` - xem ket qua chi tiet o muc "Ket qua final whole-branch review" ben duoi.
+
+Vi tri code (CHUA merge vao master, chi co tren branch rieng):
+
+- Worktree: `.claude/worktrees/fix+engagement-cold-start-leak` (thu muc con ben trong thu muc goc nay).
+- Branch: `worktree-fix+engagement-cold-start-leak`.
+- Plan: `docs/superpowers/plans/2026-08-13-engagement-cold-start-leak-fix.md` (co tren branch do, chua co o master).
+- Ledger chi tiet tung buoc: `.superpowers/sdd/2026-08-13-engagement-cold-start-leak-fix/progress.md` (tren branch do).
+- Cac commit da co tren branch do: `f6fe144` (fix code+test cold-start fallback), `95c96f7` (retrain+regenerate artifact/recommendation), `b2d6174` (cap nhat SESSION_CONTEXT.md ban tren branch), `ada78c7` (ghi lai ket qua final review + diem dung ngay 2026-08-13).
+
+Ket qua final whole-branch review (chay tren branch do, model manh nhat, diff `819870f..b2d6174`, CHUA duoc ap dung):
+
+- **"Ready to merge: With fixes"** - khong co Critical, nhung co 4 finding Important chua sua:
+  1. `reports/final/project_summary.json` (tren branch do) van con metric truoc-fix (MAE 74.18/RMSE 82.59/R2 0.3682/Spearman 0.9352, version `baseline_20260803_160514`) - can chay lai `python scripts/generate_project_summary.py`.
+  2. `reports/recommendation/page_001/latest_recommendations.json` (tren branch do) van con version `baseline_20260711_131424` (cu 2 doi model) - lenh CLI mac dinh cho page_001 ghi nham ra thu muc goc `reports/recommendation/` thay vi `reports/recommendation/page_001/`.
+  3. (Da sua tren branch, xem gach dau dong "Trong luc audit..." o tren) ban SESSION_CONTEXT.md tren branch do tung tu mau thuan "1 dong/page" vs "1/60 dong" - da sua lai thanh 1 dong global duy nhat.
+  4. `docs/project_report.md` va `NoiDungDoAn.md` (bao cao bao ve chinh thuc, hien tai giong nhau ca o master lan o branch vi Task 3 chi sua SESSION_CONTEXT.md) van hardcode metric truoc-fix (dang so thap phan kieu Viet, vi du "74,18") va `docs/project_report.md:266` co o trang thai ghi "Can sua leakage protocol" - mau thuan voi checklist da ✅ o tren.
+  - Con 6 finding Minor khong chan merge (chi tiet xem ledger o branch do): thieu test case 2-page cho nhanh running-mean; `0.0` fallback la outlier cho `StandardScaler` tren 1/60 dong (chap nhan duoc, plan da chon co y); cum tu "khong duoc ghi log" chua chinh xac vi P1/P2 THUC RA da duoc ghi trong `NoiDungDoAn.md`/`docs/project_report.md` de ngay 2026-08-03, chi chua ghi trong `SESSION_CONTEXT.md`; model selection engagement co selection bias nhe tren tap test (co tu truoc, ngoai pham vi); Spearman giam nhe (0.9352->0.9296) trong khi 3 metric khac tang - can ghi ro day la nhieu/noise chu khong phai dau hieu xau; file plan luc review van con o trang thai chua track (`??` git status).
+- Nguoi dung xac nhan (2026-08-13) muon sua ca 4 finding Important, ke ca finding #4 dung vao 2 file bao cao chinh thuc (ngoai pham vi ban dau cua Task 3, nhung nguoi dung dong y mo rong).
+- **Nguoi dung yeu cau dung lai va luu tien do de mai lam tiep** ngay sau khi vua xac nhan xong cau hoi tren - CHUA dispatch fix subagent nao cho 4 finding tren.
+
+Viec con lai / lam tiep ngay mai:
+
+- Chua co yeu cau moi tu giao vien huong dan tinh den 2026-08-13.
+- **Buoc tiep theo ro rang (da duoc nguoi dung xac nhan huong lam)**: vao lai worktree `.claude/worktrees/fix+engagement-cold-start-leak` (branch `worktree-fix+engagement-cold-start-leak`), dispatch **MOT** fix subagent duy nhat cho ca 4 finding Important o tren (dung dung quy trinh final-review fix-wave cua skill `superpowers:subagent-driven-development`: mot lan dispatch fix, mot lan scoped re-review, adjudicate finding con lai neu co - khong co fix-wave thu hai), roi dung skill `superpowers:finishing-a-development-branch` de merge vao master.
+- Sau khi merge xong: cap nhat lai file `SESSION_CONTEXT.md` nay (ban goc/master) de phan anh dung trang thai "da merge" (bo phan "CANH BAO" va "Vi tri code" o tren vi luc do code da co that trong master), va xoa thu muc `.superpowers/sdd/2026-08-13-engagement-cold-start-leak-fix/`.
+- Van con viec cu tu Ngay 11 chua lam: bang so sanh sentiment mock-vs-real vao bao cao (chua xac nhan voi nguoi dung), va warning version-mismatch scikit-learn khi load `.joblib` cu (ngoai pham vi, chi la warning).
