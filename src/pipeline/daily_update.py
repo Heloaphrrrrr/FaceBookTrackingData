@@ -134,10 +134,8 @@ def execute_pipeline(
         with sqlite3.connect(db_path) as connection:
             page_ids = [row[0] for row in connection.execute("SELECT page_id FROM pages ORDER BY page_id")]
         recommendation_outputs = []
-        for index, page_id in enumerate(page_ids):
-            report_dir = ROOT / "reports" / "recommendation"
-            if index > 0:
-                report_dir = report_dir / page_id
+        for page_id in page_ids:
+            report_dir = ROOT / "reports" / "recommendation" / page_id
             recommendation_outputs.append(
                 recommend_posting_times(
                     db_path=db_path,
