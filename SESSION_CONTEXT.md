@@ -2647,3 +2647,28 @@ Viec con lai / lam tiep ngay mai:
 - Ngay 12 (leakage cold-start fix) da **hoan thanh va merge xong vao master** (2026-08-14). Khong con viec do dang tren nhanh nao khac.
 - Van con viec cu tu Ngay 11 chua lam: bang so sanh sentiment mock-vs-real vao bao cao (chua xac nhan voi nguoi dung), va warning version-mismatch scikit-learn khi load `.joblib` cu (ngoai pham vi, chi la warning).
 - De xuat (chua lam, ngoai pham vi hom nay): ra soat lai toan bo file `SESSION_CONTEXT.md` mot lan de tim cac cho khac co the bi lech giua checklist va code thuc te (giong truong hop P1/P2 vua phat hien), vi da co tien le mot lan sua khong duoc ghi log.
+
+### Ngay 13 - 2026-08-14 - Push code len GitHub ca nhan, sua bug page-0 trong daily pipeline
+
+Muc tieu trong ngay:
+
+- Nguoi dung hoi ve kien truc "backend" cua dashboard - da giai thich (khong co API server rieng, Streamlit doc thang SQLite qua pandas, pipeline la batch script, model la joblib artifact tinh nap truc tiep trong cung process). Chi giai thich, khong doi code.
+- Nguoi dung yeu cau push toan bo code len GitHub ca nhan cua ho.
+
+Da hoan thanh:
+
+- Kiem tra an toan truoc khi push: khong co file `.env`/secret/token/credential nao bi track (grep tren `git ls-files`), repo nho (~4.6MB `.git`, 104 file track, 13 commit luc do). Khong co remote nao truoc do.
+- Nguoi dung tu cung cap URL repo tren tai khoan cua ho: `https://github.com/Heloaphrrrrr/FaceBookTrackingData.git`. Da `git remote add origin ...` va `git push -u origin master` - thanh cong (Git Credential Manager cua Windows tu xu ly dang nhap OAuth, khong can `gh` CLI vi may nay chua cai).
+- Trong luc nguoi dung tu mo dashboard qua `http://localhost:8501` (duoc khoi dong nen de demo) va bam nut "Chay pipeline ngay" de thu, phat hien mot bug that con sot trong `src/pipeline/daily_update.py`: vong lap ghi ket qua goi y gio dang bai dac cach page dau tien theo thu tu alphabet (`page_001`, index 0) ghi ra thu muc goc `reports/recommendation/` thay vi `reports/recommendation/<page_id>/` nhu moi page khac. Day la ban chat tai hien dung finding #2 cua Ngay 12 (page_001 bi stale so voi model moi nhat), nhung lan nay loi nam san trong code pipeline tu dong (`if index > 0: report_dir = report_dir / page_id`), khong phai do go lenh CLI thieu `--report-dir` nhu truoc.
+  - Sua: bo hoan toan dac cach theo `index`, MOI page (ke ca page dau tien) deu luon ghi vao thu muc rieng `reports/recommendation/<page_id>/`.
+  - Chay lai `python -m src.pipeline.daily_update` de dong bo lai ca 3 page ve cung mot model version moi nhat (`baseline_20260814_054855`), xoa 2 file thua con sot o thu muc goc (`reports/recommendation/latest_recommendations.json`, `posting_time_heatmap.csv`).
+  - Test suite: 26/26 pass sau fix va sau retrain.
+  - Tach 2 commit ro rang: `f208553` (fix code page-0) va `c3be758` (retrain + regenerate artifact/recommendation do nguoi dung bam nut demo + do chay lai de verify fix) - da push len GitHub ca nhan.
+
+Viec con lai / lam tiep khi co yeu cau moi:
+
+- **Dang cho yeu cau cu the tu giao vien huong dan** - chua co viec moi duoc giao tinh den 2026-08-14. Khi co yeu cau moi, doc lai muc nay va cac muc "Ngay N" gan nhat truoc khi bat dau viec.
+- Van con viec cu tu Ngay 11 chua lam: bang so sanh sentiment mock-vs-real vao bao cao (chua xac nhan voi nguoi dung).
+- `scikit-learn` local dang warning version-mismatch khi load `.joblib` cu - ngoai pham vi, chi la warning, chua xu ly.
+- De xuat chua lam: ra soat lai toan bo `SESSION_CONTEXT.md` mot lan de tim cac cho khac co the bi lech giua checklist va code thuc te (da co 2 tien le: P1/P2 Ngay 12, va bug page-0 hom nay).
+- Repo GitHub ca nhan cua nguoi dung da co code moi nhat: `https://github.com/Heloaphrrrrr/FaceBookTrackingData.git`, nhanh `master`. Neu lam tiep tu may/session khac, nho `git pull` truoc khi sua.
