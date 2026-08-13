@@ -60,7 +60,9 @@ def build_training_features(rows: list[dict]) -> tuple[list[dict], list[float], 
 
     for row in ordered:
         created = datetime.fromisoformat(row["created_time"])
-        fallback = mean(global_history) if global_history else float(row["engagement_score"])
+        # Cold start (no earlier post exists yet): fall back to a neutral 0.0 rather than
+        # this row's own engagement_score, which would leak the label into its own features.
+        fallback = mean(global_history) if global_history else 0.0
         topic_name = row.get("topic_name") or "unknown"
         feature = {
             "hour_of_day": created.hour,
